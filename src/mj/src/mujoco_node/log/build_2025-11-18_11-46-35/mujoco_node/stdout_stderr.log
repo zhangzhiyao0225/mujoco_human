@@ -1,0 +1,91 @@
+[ 12%] Building CXX object CMakeFiles/mujoco_node.dir/src/mujoco_node.cpp.o
+In file included from /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/MujocoMsgHandler.h:25,
+                 from /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/src/mujoco_node.cpp:22:
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+  310 |   };
+      |   ^
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::name’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::state’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::pdata’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::other’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:310:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+  329 |   };
+      |   ^
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::pdata’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::other’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::pdata’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::other’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::pdata’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::other’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::name’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::state’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::pdata’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::other’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:329:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:339:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+  339 |   };
+      |   ^
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:339:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:339:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:339:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:339:3: warning: missing initializer for member ‘mjuiDef_::name’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:339:3: warning: missing initializer for member ‘mjuiDef_::state’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:339:3: warning: missing initializer for member ‘mjuiDef_::pdata’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:339:3: warning: missing initializer for member ‘mjuiDef_::other’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:339:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/src/mujoco_node.cpp: In lambda function:
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/src/mujoco_node.cpp:145:30: warning: comparison of integer expressions of different signedness: ‘std::size_t’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  145 |             else if (written == -1)
+      |                      ~~~~~~~~^~~~~
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/src/mujoco_node.cpp: In function ‘void {anonymous}::PhysicsLoop(mujoco::Simulate&)’:
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/src/mujoco_node.cpp:666:26: warning: variable ‘stepped’ set but not used [-Wunused-but-set-variable]
+  666 |                     bool stepped = false;
+      |                          ^~~~~~~
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/src/mujoco_node.cpp: At global scope:
+/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/src/mujoco_node.cpp:313:6: warning: ‘void {anonymous}::apply_ctrl(mjModel*, mjData*)’ defined but not used [-Wunused-function]
+  313 | void apply_ctrl(mjModel* m, mjData* d)
+      |      ^~~~~~~~~~
+[ 25%] Linking CXX executable mujoco_node
+[100%] Built target mujoco_node
+-- Install configuration: ""
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/lib/mujoco_node/mujoco_node
+-- Set runtime path of "/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/lib/mujoco_node/mujoco_node" to ""
+-- Up-to-date: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/ament_index/resource_index/package_run_dependencies/mujoco_node
+-- Up-to-date: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/ament_index/resource_index/parent_prefix_path/mujoco_node
+-- Up-to-date: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/environment/ament_prefix_path.sh
+-- Up-to-date: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/environment/path.sh
+-- Up-to-date: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/environment/path.dsv
+-- Up-to-date: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/local_setup.bash
+-- Up-to-date: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/local_setup.sh
+-- Up-to-date: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/local_setup.zsh
+-- Up-to-date: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/local_setup.dsv
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/package.dsv
+-- Up-to-date: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/ament_index/resource_index/packages/mujoco_node
+-- Up-to-date: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/cmake/mujoco_nodeConfig.cmake
+-- Up-to-date: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/cmake/mujoco_nodeConfig-version.cmake
+-- Up-to-date: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/package.xml

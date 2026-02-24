@@ -1,0 +1,22 @@
+Consolidate compiler generated dependencies of target mujoco_node
+[ 12%] Building CXX object CMakeFiles/mujoco_node.dir/src/simulate.cc.o
+[ 25%] Linking CXX executable mujoco_node
+[100%] Built target mujoco_node
+-- Install configuration: ""
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/lib/mujoco_node/mujoco_node
+-- Set runtime path of "/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/lib/mujoco_node/mujoco_node" to ""
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/ament_index/resource_index/package_run_dependencies/mujoco_node
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/ament_index/resource_index/parent_prefix_path/mujoco_node
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/environment/ament_prefix_path.sh
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/environment/ament_prefix_path.dsv
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/environment/path.sh
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/environment/path.dsv
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/local_setup.bash
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/local_setup.sh
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/local_setup.zsh
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/local_setup.dsv
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/package.dsv
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/ament_index/resource_index/packages/mujoco_node
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/cmake/mujoco_nodeConfig.cmake
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/cmake/mujoco_nodeConfig-version.cmake
+-- Installing: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/package.xml

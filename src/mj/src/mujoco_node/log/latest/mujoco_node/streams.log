@@ -1,0 +1,88 @@
+[0.007s] Invoking command in '/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node -- -j24 -l24
+[0.045s] Consolidate compiler generated dependencies of target mujoco_node
+[0.056s] [ 12%] Building CXX object CMakeFiles/mujoco_node.dir/src/MujocoMsgHandler.cpp.o
+[1.243s] In file included from /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/MujocoMsgHandler.h:25,
+[1.243s]                  from /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/src/MujocoMsgHandler.cpp:1:
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.243s]   311 |   };
+[1.243s]       |   ^
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::name’ [-Wmissing-field-initializers]
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::state’ [-Wmissing-field-initializers]
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::pdata’ [-Wmissing-field-initializers]
+[1.243s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::other’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:311:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.244s]   330 |   };
+[1.244s]       |   ^
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::pdata’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::other’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::pdata’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::other’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::pdata’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::other’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.244s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.245s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::name’ [-Wmissing-field-initializers]
+[1.245s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::state’ [-Wmissing-field-initializers]
+[1.245s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::pdata’ [-Wmissing-field-initializers]
+[1.245s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::other’ [-Wmissing-field-initializers]
+[1.245s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:330:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.245s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:340:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.245s]   340 |   };
+[1.245s]       |   ^
+[1.245s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:340:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.245s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:340:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.245s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:340:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.245s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:340:3: warning: missing initializer for member ‘mjuiDef_::name’ [-Wmissing-field-initializers]
+[1.245s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:340:3: warning: missing initializer for member ‘mjuiDef_::state’ [-Wmissing-field-initializers]
+[1.245s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:340:3: warning: missing initializer for member ‘mjuiDef_::pdata’ [-Wmissing-field-initializers]
+[1.245s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:340:3: warning: missing initializer for member ‘mjuiDef_::other’ [-Wmissing-field-initializers]
+[1.245s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/include/mujoco_node/simulate.h:340:3: warning: missing initializer for member ‘mjuiDef_::otherint’ [-Wmissing-field-initializers]
+[1.299s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/src/MujocoMsgHandler.cpp: In member function ‘std::shared_ptr<Galileo::MujocoMsgHandler::ActuatorCmds> Galileo::MujocoMsgHandler::get_actuator_cmds_ptr()’:
+[1.299s] /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/src/MujocoMsgHandler.cpp:63:1: warning: no return statement in function returning non-void [-Wreturn-type]
+[1.299s]    63 | }
+[1.299s]       | ^
+[5.730s] [ 25%] Linking CXX executable mujoco_node
+[6.038s] [100%] Built target mujoco_node
+[6.046s] Invoked command in '/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node -- -j24 -l24
+[6.051s] Invoking command in '/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node
+[6.056s] -- Install configuration: ""
+[6.056s] -- Installing: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/lib/mujoco_node/mujoco_node
+[6.059s] -- Set runtime path of "/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/lib/mujoco_node/mujoco_node" to ""
+[6.059s] -- Up-to-date: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/ament_index/resource_index/package_run_dependencies/mujoco_node
+[6.059s] -- Up-to-date: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/ament_index/resource_index/parent_prefix_path/mujoco_node
+[6.059s] -- Up-to-date: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/environment/ament_prefix_path.sh
+[6.059s] -- Up-to-date: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/environment/ament_prefix_path.dsv
+[6.059s] -- Up-to-date: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/environment/path.sh
+[6.060s] -- Up-to-date: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/environment/path.dsv
+[6.060s] -- Up-to-date: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/local_setup.bash
+[6.060s] -- Up-to-date: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/local_setup.sh
+[6.060s] -- Up-to-date: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/local_setup.zsh
+[6.060s] -- Up-to-date: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/local_setup.dsv
+[6.060s] -- Installing: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/package.dsv
+[6.060s] -- Up-to-date: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/ament_index/resource_index/packages/mujoco_node
+[6.060s] -- Up-to-date: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/cmake/mujoco_nodeConfig.cmake
+[6.060s] -- Up-to-date: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/cmake/mujoco_nodeConfig-version.cmake
+[6.060s] -- Up-to-date: /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node/share/mujoco_node/package.xml
+[6.060s] Invoked command in '/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node

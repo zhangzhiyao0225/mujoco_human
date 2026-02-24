@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from custom_msgs/srv/MujocoMsg.msg
+// generated code does not contain a copyright notice
+
+
+module custom_msgs {
+  module msg {
+    typedef int32 int32__4[4];
+    @verbatim (language="comment", text=
+      "custom_msgs/msg/MujocoMsg.msg")
+    struct MujocoMsg {
+      @verbatim (language="comment", text=
+        "地面反力向量（12 维：4 条腿 * 每条腿 3 维力）")
+      sequence<double> ground_reaction_force;
+
+      @verbatim (language="comment", text=
+        "每条腿的接触状态（0/1），长度固定为 4")
+      int32__4 contact_state;
+    };
+  };
+};

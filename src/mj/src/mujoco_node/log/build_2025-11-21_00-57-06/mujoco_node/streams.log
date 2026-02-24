@@ -1,0 +1,41 @@
+[0.008s] Invoking command in '/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node -DCMAKE_INSTALL_PREFIX=/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node
+[0.048s] -- The C compiler identification is GNU 11.4.0
+[0.085s] -- The CXX compiler identification is GNU 11.4.0
+[0.090s] -- Detecting C compiler ABI info
+[0.143s] -- Detecting C compiler ABI info - done
+[0.146s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.147s] -- Detecting C compile features
+[0.147s] -- Detecting C compile features - done
+[0.148s] -- Detecting CXX compiler ABI info
+[0.202s] -- Detecting CXX compiler ABI info - done
+[0.206s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.206s] -- Detecting CXX compile features
+[0.206s] -- Detecting CXX compile features - done
+[0.207s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.400s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.448s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[0.472s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.474s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.478s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.483s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.491s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.512s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.513s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.581s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.599s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.623s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.627s] -- Looking for pthread.h
+[0.680s] -- Looking for pthread.h - found
+[0.680s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.731s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.732s] -- Found Threads: TRUE  
+[0.756s] -- Found custom_msgs: 0.0.0 (/home/yzc/huahui1120/huahui/src/mj/src/custom_msgs/install/custom_msgs/share/custom_msgs/cmake)
+[0.760s] -- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.774s] [31mCMake Error at CMakeLists.txt:25 (message):
+[0.774s]   环境变量 MUJOCO_ROOT 未设置，请先在 ~/.bashrc 里 export
+[0.774s]   MUJOCO_ROOT=/home/huahui/zzy/mujoco-3.3.7
+[0.774s] 
+[0.774s] -- Configuring incomplete, errors occurred!
+[0.774s] See also "/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node/CMakeFiles/CMakeOutput.log".
+[0.774s] [0m
+[0.779s] Invoked command in '/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/yzc/huahui1120/huahui/src/mj/src/mujoco_node -DCMAKE_INSTALL_PREFIX=/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/install/mujoco_node

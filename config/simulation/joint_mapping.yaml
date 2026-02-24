@@ -1,0 +1,31 @@
+# 关节符号映射（用于调整关节方向）
+joint_map:
+  l_hip_p: {model_id: 0, sign: 1, kp: 150,kd: 1.5, ang: 0}
+  l_hip_r: {model_id: 1, sign: 1, kp: 150,kd: 1.5, ang: 0}
+  l_hip_y: {model_id: 2, sign: 1, kp: 100,kd: 1.0, ang: 0}
+  l_knee: {model_id: 3, sign: 1, kp: 150,kd: 1.5, ang: 0}
+  l_ankle_p: {model_id: 4, sign: 1, kp: 30,kd: 1.0, ang: 0}
+  l_ankle_r: {model_id: 5, sign: 1, kp: 30,kd: 1.0, ang: 0}
+
+  r_hip_p: {model_id: 6, sign: 1, kp: 150,kd: 1.5, ang: 0}
+  r_hip_r: {model_id: 7, sign: 1, kp: 150,kd: 1.5, ang: 0}
+  r_hip_y: {model_id: 8, sign: 1, kp: 100,kd: 1.0, ang: 0}
+  r_knee: {model_id: 9, sign: 1, kp: 150,kd: 1.5, ang: 0}
+  r_ankle_p: {model_id: 10, sign: 1, kp: 30,kd: 1.0, ang: 0}
+  r_ankle_r: {model_id: 11, sign: 1, kp: 30,kd: 1.0, ang: 0}
+
+  waist_y: {model_id: 12, sign: 1, kp: 200,kd: 2.0, ang: 0}
+
+  l_shoulder_p: {model_id: 13, sign: 1, kp: 30,kd: 1.0, ang: 0}
+  l_shoulder_r: {model_id: 14, sign: 1, kp: 20,kd: 1.0, ang: 0}
+  l_shoulder_y: {model_id: 15, sign: 1, kp: 10,kd: 1.0, ang: 0}
+  l_elbow_p: {model_id: 16, sign: 1, kp: 10,kd: 1.0, ang: 0}
+  l_elbow_y: {model_id: 17, sign: 1, kp: 10,kd: 1.0, ang: 0}
+
+  r_shoulder_p: {model_id: 18, sign: 1, kp: 30,kd: 1.0, ang: 0}
+  r_shoulder_r: {model_id: 19, sign: 1, kp: 20,kd: 1.0, ang: 0}
+  r_shoulder_y: {model_id: 20, sign: 1, kp: 10,kd: 1.0, ang: 0}
+  r_elbow_p: {model_id: 21, sign: 1, kp: 10,kd: 1.0, ang: 0}
+  r_elbow_y: {model_id: 22, sign: 1, kp: 10,kd: 1.0, ang: 0}
+
+  head_y: {model_id: 23, sign: 1, kp: 30,kd: 1.0, ang: 0}

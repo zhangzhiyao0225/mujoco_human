@@ -1,0 +1,86 @@
+[0.000000] (-) TimerEvent: {}
+[0.000086] (custom_msgs) JobQueued: {'identifier': 'custom_msgs', 'dependencies': OrderedDict()}
+[0.000099] (mujoco_node) JobQueued: {'identifier': 'mujoco_node', 'dependencies': OrderedDict([('custom_msgs', '/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/install/custom_msgs')])}
+[0.000218] (custom_msgs) JobStarted: {'identifier': 'custom_msgs'}
+[0.006466] (custom_msgs) JobProgress: {'identifier': 'custom_msgs', 'progress': 'cmake'}
+[0.006818] (custom_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/custom_msgs', '-DCMAKE_INSTALL_PREFIX=/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/install/custom_msgs'], 'cwd': '/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/build/custom_msgs', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/yzc'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'yzc'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/yzc/.config/Cursor/clp/6fe284ae87274d9cb2cdffc89b193492.zh-cn/tcf.json","messagesFile":"/home/yzc/.config/Cursor/clp/6fe284ae87274d9cb2cdffc89b193492.zh-cn/45fd70f3fe72037444ba35c9e51ce86a1977ac10/nls.messages.json","corruptMarkerFile":"/home/yzc/.config/Cursor/clp/6fe284ae87274d9cb2cdffc89b193492.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"6fe284ae87274d9cb2cdffc89b193492.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/yzc/.config/Cursor/clp/6fe284ae87274d9cb2cdffc89b193492.zh-cn/tcf.json","_cacheRoot":"/home/yzc/.config/Cursor/clp/6fe284ae87274d9cb2cdffc89b193492.zh-cn","_resolvedLanguagePackCoreLocation":"/home/yzc/.config/Cursor/clp/6fe284ae87274d9cb2cdffc89b193492.zh-cn/45fd70f3fe72037444ba35c9e51ce86a1977ac10","_corruptedFile":"/home/yzc/.config/Cursor/clp/6fe284ae87274d9cb2cdffc89b193492.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('SSH_AGENT_PID', '9760'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/openrobots/lib:/usr/local/lib:/usr/local/lib/libmujoco.so.3.2.7:/anaconda3/envs/v1d6_sim/lib/python3.10/site-packages/nvidia/cusparse/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/openrobots/lib:/usr/local/lib:/usr/local/lib/libmujoco.so.3.2.7:/anaconda3/envs/v1d6_sim/lib/python3.10/site-packages/nvidia/cusparse/lib::/usr/lib/nvidia:/usr/lib/nvidia'), ('HOME', '/home/yzc'), ('CHROME_DESKTOP', 'cursor.desktop'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-74e54583-2.0.-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/cursor.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '2521'), ('SYSTEMD_EXEC_PID', '2837'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '811271'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('MANDATORY_PATH', '/usr/share/gconf/ubuntu.mandatory.path'), ('IM_CONFIG_PHASE', '1'), ('VSCODE_L10N_BUNDLE_LOCATION', 'file:///home/yzc/.cursor/extensions/ms-ceintl.vscode-language-pack-zh-hans-1.99.0-universal/translations/extensions/vscode.markdown-language-features.i18n.json'), ('COLCON_PREFIX_PATH', '/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'yzc'), ('FORCE_COLOR', '0'), ('JOURNAL_STREAM', '8:3932'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/openrobots/lib/pkgconfig:/usr/local/lib/pkgconfig:/opt/openrobots/lib/pkgconfig:/usr/local/lib/pkgconfig:'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/ubuntu.default.path'), ('USERNAME', 'yzc'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('COMPOSER_NO_INTERACTION', '1'), ('WINDOWPATH', '2'), ('PATH', '/home/yzc/.local/bin:/opt/openrobots/bin:/usr/local/bin:/anaconda3/envs/v1d6_sim/lib/python3.10/site-packages/nvidia/cusparse/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/openrobots/lib:/usr/local/lib:/usr/local/lib/libmujoco.so.3.2.7:/anaconda3/envs/v1d6_sim/lib/python3.10/site-packages/nvidia/cusparse/lib::/usr/lib/nvidia:/usr/lib/nvidia:/home/yzc/.local/bin:/opt/ros/humble/bin:/opt/openrobots/bin:/usr/local/bin:/anaconda3/envs/v1d6_sim/lib/python3.10/site-packages/nvidia/cusparse/lib:.:/usr/lib/nvidia:/home/yzc/anaconda3/bin:/home/yzc/anaconda3/condabin:/home/yzc/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/yzc/anaconda3/bin:/home/yzc/anaconda3/bin'), ('SESSION_MANAGER', 'local/yzc-Galileo:@/tmp/.ICE-unix/2809,unix/yzc-Galileo:/tmp/.ICE-unix/2809'), ('INVOCATION_ID', 'b43960a5a5574c7dae66897981226b1f'), ('PAPERSIZE', 'a4'), ('VK_ICD_FILENAMES', '/usr/share/vulkan/icd.d/nvidia_icd.json'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('VSCODE_PROCESS_TITLE', 'extension-host  [3-52]'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('CURSOR_AGENT', '1'), ('DISPLAY', ':1'), ('LD_PRELOAD', '/usr/lib/x86_64-linux-gnu/libGLEW.so'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', ''), ('CURSOR_TRACE_ID', '356af754d73c43f2b543f4223a8a51ca'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/tmp/ssh-XXXXXXcupMUU/agent.9759'), ('GSETTINGS_SCHEMA_DIR', '/home/yzc/anaconda3/share/glib-2.0/schemas'), ('ROS_DOMAIN_ID', '88'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/yzc/anaconda3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('WEBOTS_HOME', '/usr/local/webots/'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/build/custom_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/yzc/anaconda3/bin/conda'), ('VSCODE_CODE_CACHE_PATH', '/home/yzc/.config/Cursor/CachedData/45fd70f3fe72037444ba35c9e51ce86a1977ac10'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/home/yzc/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/openrobots/lib/python3.10/site-packages:/usr/local/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/opt/openrobots/lib/python3.10/site-packages:/usr/local/lib/python3.10/site-packages::/home/yzc/Documents/IsaacLab:/home/yzc/Documents/IsaacLab'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('CONDA_PREFIX', '/home/yzc/anaconda3'), ('GSETTINGS_SCHEMA_DIR_CONDA_BACKUP', ''), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/openrobots:/opt/openrobots::/opt/ros/humble'), ('VSCODE_PID', '811271'), ('LIBGL_DRIVERS_PATH', '/usr/lib/x86_64-linux-gnu/dri')]), 'shell': False}
+[0.051799] (custom_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.090745] (custom_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.095591] (custom_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.099836] (-) TimerEvent: {}
+[0.153183] (custom_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.156666] (custom_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.156791] (custom_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.156974] (custom_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.158403] (custom_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.199920] (-) TimerEvent: {}
+[0.215779] (custom_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.219332] (custom_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.219454] (custom_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.219681] (custom_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.220805] (custom_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.300000] (-) TimerEvent: {}
+[0.400139] (-) TimerEvent: {}
+[0.437269] (custom_msgs) StdoutLine: {'line': b'-- Found Python3: /home/yzc/anaconda3/bin/python3 (found version "3.11.7") found components: Interpreter \n'}
+[0.487019] (custom_msgs) StdoutLine: {'line': b'-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.500206] (-) TimerEvent: {}
+[0.508242] (custom_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.510531] (custom_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.514517] (custom_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.520109] (custom_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.527637] (custom_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.548491] (custom_msgs) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.549661] (custom_msgs) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.600309] (-) TimerEvent: {}
+[0.618053] (custom_msgs) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.636569] (custom_msgs) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.667322] (custom_msgs) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.673321] (custom_msgs) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.700401] (-) TimerEvent: {}
+[0.732277] (custom_msgs) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.732564] (custom_msgs) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.793173] (custom_msgs) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.793711] (custom_msgs) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.800463] (-) TimerEvent: {}
+[0.819074] (custom_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.900532] (-) TimerEvent: {}
+[0.909181] (custom_msgs) StderrLine: {'line': b'CMake Error at /opt/ros/humble/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:59 (message):\n'}
+[0.909288] (custom_msgs) StderrLine: {'line': b'  execute_process(/home/yzc/anaconda3/bin/python3 -m rosidl_adapter\n'}
+[0.909319] (custom_msgs) StderrLine: {'line': b'  --package-name custom_msgs --arguments-file\n'}
+[0.909346] (custom_msgs) StderrLine: {'line': b'  /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/build/custom_msgs/rosidl_adapter__arguments__custom_msgs.json\n'}
+[0.909370] (custom_msgs) StderrLine: {'line': b'  --output-dir\n'}
+[0.909392] (custom_msgs) StderrLine: {'line': b'  /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/build/custom_msgs/rosidl_adapter/custom_msgs\n'}
+[0.909417] (custom_msgs) StderrLine: {'line': b'  --output-file\n'}
+[0.909438] (custom_msgs) StderrLine: {'line': b'  /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/build/custom_msgs/rosidl_adapter/custom_msgs.idls)\n'}
+[0.909460] (custom_msgs) StderrLine: {'line': b'  returned error code 1:\n'}
+[0.909481] (custom_msgs) StderrLine: {'line': b'\n'}
+[0.909503] (custom_msgs) StderrLine: {'line': b'  Traceback (most recent call last):\n'}
+[0.909525] (custom_msgs) StderrLine: {'line': b'\n'}
+[0.909546] (custom_msgs) StderrLine: {'line': b'    File "<frozen runpy>", line 198, in _run_module_as_main\n'}
+[0.909566] (custom_msgs) StderrLine: {'line': b'    File "<frozen runpy>", line 88, in _run_code\n'}
+[0.909587] (custom_msgs) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__main__.py", line 19, in <module>\n'}
+[0.909608] (custom_msgs) StderrLine: {'line': b'      sys.exit(main())\n'}
+[0.909628] (custom_msgs) StderrLine: {'line': b'               ^^^^^^\n'}
+[0.909648] (custom_msgs) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/main.py", line 53, in main\n'}
+[0.909668] (custom_msgs) StderrLine: {'line': b'      abs_idl_file = convert_to_idl(\n'}
+[0.909688] (custom_msgs) StderrLine: {'line': b'                     ^^^^^^^^^^^^^^^\n'}
+[0.909709] (custom_msgs) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__init__.py", line 18, in convert_to_idl\n'}
+[0.909729] (custom_msgs) StderrLine: {'line': b'      from rosidl_adapter.msg import convert_msg_to_idl\n'}
+[0.909754] (custom_msgs) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/msg/__init__.py", line 16, in <module>\n'}
+[0.909779] (custom_msgs) StderrLine: {'line': b'      from rosidl_adapter.resource import expand_template\n'}
+[0.909799] (custom_msgs) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 19, in <module>\n'}
+[0.909819] (custom_msgs) StderrLine: {'line': b'      import em\n'}
+[0.909838] (custom_msgs) StderrLine: {'line': b'\n'}
+[0.909858] (custom_msgs) StderrLine: {'line': b"  ModuleNotFoundError: No module named 'em'\n"}
+[0.909879] (custom_msgs) StderrLine: {'line': b'\n'}
+[0.909900] (custom_msgs) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.909921] (custom_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:130 (rosidl_adapt_interfaces)\n'}
+[0.909941] (custom_msgs) StderrLine: {'line': b'  CMakeLists.txt:16 (rosidl_generate_interfaces)\n'}
+[0.909961] (custom_msgs) StderrLine: {'line': b'\n'}
+[0.909981] (custom_msgs) StderrLine: {'line': b'\n'}
+[0.910001] (custom_msgs) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.910022] (custom_msgs) StdoutLine: {'line': b'See also "/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/build/custom_msgs/CMakeFiles/CMakeOutput.log".\n'}
+[0.915122] (custom_msgs) CommandEnded: {'returncode': 1}
+[0.928086] (custom_msgs) JobEnded: {'identifier': 'custom_msgs', 'rc': 1}
+[0.938334] (mujoco_node) JobSkipped: {'identifier': 'mujoco_node'}
+[0.938371] (-) EventReactorShutdown: {}

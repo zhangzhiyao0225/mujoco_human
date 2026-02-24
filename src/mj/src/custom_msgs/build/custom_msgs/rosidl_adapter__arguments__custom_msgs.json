@@ -1,0 +1,8 @@
+{
+  "package_name": "custom_msgs",
+  "non_idl_tuples": [
+    "/home/yzc/huahui1120/huahui/src/mj/src/custom_msgs:srv/ActuatorCmds.msg",
+    "/home/yzc/huahui1120/huahui/src/mj/src/custom_msgs:srv/ToSimMsg.msg",
+    "/home/yzc/huahui1120/huahui/src/mj/src/custom_msgs:srv/MujocoMsg.msg"
+  ]
+}

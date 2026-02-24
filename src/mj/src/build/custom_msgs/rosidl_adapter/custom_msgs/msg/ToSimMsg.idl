@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from custom_msgs/srv/ToSimMsg.msg
+// generated code does not contain a copyright notice
+
+
+module custom_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "custom_msgs/msg/ToSimMsg.msg")
+    struct ToSimMsg {
+      @verbatim (language="comment", text=
+        "是否开始仿真 / 是否执行初始化动作")
+      boolean start_simulation;
+
+      @verbatim (language="comment", text=
+        "需要重置的执行器/关节名字（还是 actuator 名字）")
+      sequence<string> actuators_name;
+
+      @verbatim (language="comment", text=
+        "对应每个 actuator（或关节）的初始关节角")
+      sequence<double> initial_joint_positions;
+    };
+  };
+};

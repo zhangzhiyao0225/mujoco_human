@@ -1,0 +1,33 @@
+struct MotorCommand
+{
+    boolean enable;//代表当前数据是否有效
+    uint32 mode;
+    uint32 ModelId;
+    float TargetVelocity;
+    float TargetPosition;
+    float TargetCurrent;
+    float TargetTorque;
+    float Kp;
+    float Kd;
+    float CurrentLimit;
+    // 0: no action, 1: zeroing stop, 2: zeroing reset, 5: set current pos as 0, 6: set can id, 7: reset can id, 8: query can id
+    uint32 action;
+};
+struct ForceTorqueData
+{
+    boolean enable;//代表当前数据是否有效
+    float force_x;
+    float force_y;
+    float force_z;
+    float torque_x; 
+    float torque_y; 
+    float torque_z;
+};
+struct RobotControlCommand
+{
+    MotorCommand motors[24];//电机
+    ForceTorqueData force[2]; //力传感器
+    boolean emergency_stop;//即停
+    boolean power_on;
+    uint64 timestamp;//时间辍
+};

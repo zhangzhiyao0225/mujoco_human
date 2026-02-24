@@ -1,0 +1,10 @@
+/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node/CMakeFiles/uninstall.dir
+/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node/CMakeFiles/mujoco_node_uninstall.dir
+/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node/CMakeFiles/mujoco_node.dir
+/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node/CMakeFiles/test.dir
+/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node/CMakeFiles/edit_cache.dir
+/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node/CMakeFiles/rebuild_cache.dir
+/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node/CMakeFiles/list_install_components.dir
+/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node/CMakeFiles/install.dir
+/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node/CMakeFiles/install/local.dir
+/home/yzc/huahui1120/huahui/src/mj/src/mujoco_node/build/mujoco_node/CMakeFiles/install/strip.dir

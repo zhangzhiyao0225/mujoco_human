@@ -1,0 +1,24 @@
+-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found custom_msgs: 0.0.0 (/home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/custom_msgs/install/custom_msgs/share/custom_msgs/cmake)
+-- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found MuJoCo include: /home/yzc/mujoco/include
+-- Found MuJoCo library: /usr/local/lib/libmujoco.so
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/yzc/Documents/huahui_quadruped/robot-dog-control/src/mj/src/mujoco_node/build/mujoco_node
+[ 50%] Building CXX object CMakeFiles/mujoco_node.dir/src/platform_ui_adapter.cc.o
+[ 50%] Building CXX object CMakeFiles/mujoco_node.dir/src/glfw_dispatch.cc.o
+[ 50%] Building CXX object CMakeFiles/mujoco_node.dir/src/lodepng.cpp.o
+[ 50%] Building CXX object CMakeFiles/mujoco_node.dir/src/simulate.cc.o
+[ 75%] Building CXX object CMakeFiles/mujoco_node.dir/src/glfw_adapter.cc.o
+[ 75%] Building CXX object CMakeFiles/mujoco_node.dir/src/MujocoMsgHandler.cpp.o
+[ 87%] Building CXX object CMakeFiles/mujoco_node.dir/src/mujoco_node.cpp.o

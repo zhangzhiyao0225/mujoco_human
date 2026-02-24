@@ -1,0 +1,2 @@
+source;share/mujoco_node/environment/ament_prefix_path.sh
+source;share/mujoco_node/environment/path.sh

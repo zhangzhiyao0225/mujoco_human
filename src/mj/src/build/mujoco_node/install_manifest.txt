@@ -1,0 +1,16 @@
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/lib/mujoco_node/mujoco_node
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/ament_index/resource_index/package_run_dependencies/mujoco_node
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/ament_index/resource_index/parent_prefix_path/mujoco_node
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/mujoco_node/environment/ament_prefix_path.sh
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/mujoco_node/environment/ament_prefix_path.dsv
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/mujoco_node/environment/path.sh
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/mujoco_node/environment/path.dsv
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/mujoco_node/local_setup.bash
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/mujoco_node/local_setup.sh
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/mujoco_node/local_setup.zsh
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/mujoco_node/local_setup.dsv
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/mujoco_node/package.dsv
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/ament_index/resource_index/packages/mujoco_node
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/mujoco_node/cmake/mujoco_nodeConfig.cmake
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/mujoco_node/cmake/mujoco_nodeConfig-version.cmake
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/mujoco_node/share/mujoco_node/package.xml

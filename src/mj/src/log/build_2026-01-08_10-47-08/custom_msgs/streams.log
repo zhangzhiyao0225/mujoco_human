@@ -1,0 +1,305 @@
+[0.005s] Invoking command in '/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/custom_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/huahui/zzy/humaniod_mujoco/src/mj/src/custom_msgs -DCMAKE_INSTALL_PREFIX=/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs
+[0.052s] -- The C compiler identification is GNU 13.1.0
+[0.082s] -- The CXX compiler identification is GNU 13.1.0
+[0.088s] -- Detecting C compiler ABI info
+[0.124s] -- Detecting C compiler ABI info - done
+[0.127s] -- Check for working C compiler: /usr/bin/gcc-13 - skipped
+[0.127s] -- Detecting C compile features
+[0.127s] -- Detecting C compile features - done
+[0.129s] -- Detecting CXX compiler ABI info
+[0.188s] -- Detecting CXX compiler ABI info - done
+[0.191s] -- Check for working CXX compiler: /usr/bin/g++-13 - skipped
+[0.191s] -- Detecting CXX compile features
+[0.191s] -- Detecting CXX compile features - done
+[0.203s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.276s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.329s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.378s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.381s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.387s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.396s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.406s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.436s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.438s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.486s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.501s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.520s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.526s] -- Looking for pthread.h
+[0.575s] -- Looking for pthread.h - found
+[0.575s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.631s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.631s] -- Found Threads: TRUE  
+[0.662s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.805s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.950s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.019s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.032s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.033s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.047s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.047s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.047s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.047s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.057s] -- Found PythonExtra: .so  
+[1.073s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.097s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.097s] -- Configured cppcheck include dirs: 
+[1.097s] -- Configured cppcheck exclude dirs and/or files: 
+[1.099s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.102s] -- Added test 'lint_cmake' to check CMake code style
+[1.103s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.113s] -- Added test 'uncrustify' to check C / C++ code style
+[1.113s] -- Configured uncrustify additional arguments: 
+[1.115s] -- Added test 'xmllint' to check XML markup files
+[1.116s] -- Configuring done
+[1.128s] -- Generating done
+[1.132s] -- Build files have been written to: /home/huahui/zzy/humaniod_mujoco/src/mj/src/build/custom_msgs
+[1.139s] Invoked command in '/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/custom_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/huahui/zzy/humaniod_mujoco/src/mj/src/custom_msgs -DCMAKE_INSTALL_PREFIX=/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs
+[1.140s] Invoking command in '/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/custom_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/huahui/zzy/humaniod_mujoco/src/mj/src/build/custom_msgs -- -j32 -l32
+[1.160s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.165s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.169s] [  4%] Built target ament_cmake_python_copy_custom_msgs
+[1.279s] running egg_info
+[1.279s] creating custom_msgs.egg-info
+[1.279s] writing custom_msgs.egg-info/PKG-INFO
+[1.280s] writing dependency_links to custom_msgs.egg-info/dependency_links.txt
+[1.280s] writing top-level names to custom_msgs.egg-info/top_level.txt
+[1.280s] writing manifest file 'custom_msgs.egg-info/SOURCES.txt'
+[1.281s] reading manifest file 'custom_msgs.egg-info/SOURCES.txt'
+[1.281s] writing manifest file 'custom_msgs.egg-info/SOURCES.txt'
+[1.296s] [  4%] Built target ament_cmake_python_build_custom_msgs_egg
+[1.369s] [  4%] Built target custom_msgs__cpp
+[1.374s] [  8%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.374s] [  8%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.374s] [ 10%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.376s] [ 12%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/actuator_cmds__functions.c.o[0m
+[1.376s] [ 14%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/mujoco_msg__functions.c.o[0m
+[1.376s] [ 17%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_c.dir/rosidl_generator_c/custom_msgs/msg/detail/to_sim_msg__functions.c.o[0m
+[1.407s] [ 19%] [32m[1mLinking C shared library libcustom_msgs__rosidl_generator_c.so[0m
+[1.425s] [ 19%] Built target custom_msgs__rosidl_generator_c
+[1.430s] [ 21%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.431s] [ 23%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.431s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.547s] [ 27%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/actuator_cmds__type_support.cpp.o[0m
+[1.547s] [ 29%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/to_sim_msg__type_support.cpp.o[0m
+[1.548s] [ 31%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_msgs/msg/mujoco_msg__type_support.cpp.o[0m
+[1.566s] [ 34%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/mujoco_msg__type_support.cpp.o[0m
+[1.566s] [ 38%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/to_sim_msg__type_support.cpp.o[0m
+[1.566s] [ 38%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_msgs/msg/detail/actuator_cmds__type_support.cpp.o[0m
+[1.576s] [ 44%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/to_sim_msg__type_support.cpp.o[0m
+[1.576s] [ 44%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/mujoco_msg__type_support.cpp.o[0m
+[1.576s] [ 44%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_msgs/msg/detail/dds_fastrtps/actuator_cmds__type_support.cpp.o[0m
+[1.607s] [ 46%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/actuator_cmds__type_support.cpp.o[0m
+[1.607s] [ 51%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/mujoco_msg__type_support.cpp.o[0m
+[1.607s] [ 51%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_msgs/msg/to_sim_msg__type_support.cpp.o[0m
+[1.626s] [ 53%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_c.so[0m
+[1.630s] [ 55%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/actuator_cmds__type_support.c.o[0m
+[1.630s] [ 57%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/mujoco_msg__type_support.c.o[0m
+[1.631s] [ 59%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_msgs/msg/detail/to_sim_msg__type_support.c.o[0m
+[1.635s] [ 61%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/to_sim_msg__type_support_c.cpp.o[0m
+[1.635s] [ 63%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/actuator_cmds__type_support_c.cpp.o[0m
+[1.635s] [ 65%] [32mBuilding CXX object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_msgs/msg/detail/mujoco_msg__type_support_c.cpp.o[0m
+[1.651s] [ 65%] Built target custom_msgs__rosidl_typesupport_c
+[1.662s] [ 68%] [32m[1mLinking C shared library libcustom_msgs__rosidl_typesupport_introspection_c.so[0m
+[1.674s] [ 70%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_cpp.so[0m
+[1.679s] [ 70%] Built target custom_msgs__rosidl_typesupport_introspection_c
+[1.699s] [ 70%] Built target custom_msgs__rosidl_typesupport_cpp
+[1.762s] [ 72%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[1.799s] [ 72%] Built target custom_msgs__rosidl_typesupport_introspection_cpp
+[1.809s] [ 74%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[1.823s] [ 76%] [32m[1mLinking CXX shared library libcustom_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[1.847s] [ 76%] Built target custom_msgs__rosidl_typesupport_fastrtps_c
+[1.861s] [ 76%] Built target custom_msgs__rosidl_typesupport_fastrtps_cpp
+[1.871s] [ 76%] Built target custom_msgs
+[1.879s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[2.195s] [ 78%] Built target custom_msgs__py
+[2.203s] [ 80%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_actuator_cmds_s.c.o[0m
+[2.203s] [ 85%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_mujoco_msg_s.c.o[0m
+[2.203s] [ 85%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_generator_py.dir/rosidl_generator_py/custom_msgs/msg/_to_sim_msg_s.c.o[0m
+[2.284s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/custom_msgs/libcustom_msgs__rosidl_generator_py.so[0m
+[2.302s] [ 87%] Built target custom_msgs__rosidl_generator_py
+[2.313s] [ 89%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[2.313s] [ 93%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[2.313s] [ 93%] [32mBuilding C object CMakeFiles/custom_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[2.355s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.355s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.357s] [100%] [32m[1mLinking C shared library rosidl_generator_py/custom_msgs/custom_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.370s] [100%] Built target custom_msgs__rosidl_typesupport_introspection_c__pyext
+[2.370s] [100%] Built target custom_msgs__rosidl_typesupport_fastrtps_c__pyext
+[2.371s] [100%] Built target custom_msgs__rosidl_typesupport_c__pyext
+[2.377s] Invoked command in '/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/custom_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/huahui/zzy/humaniod_mujoco/src/mj/src/build/custom_msgs -- -j32 -l32
+[2.381s] Invoking command in '/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/custom_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/huahui/zzy/humaniod_mujoco/src/mj/src/build/custom_msgs
+[2.386s] -- Install configuration: ""
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/ament_index/resource_index/rosidl_interfaces/custom_msgs
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/to_sim_msg__type_support.h
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/actuator_cmds__type_support.h
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/mujoco_msg__type_support.h
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/mujoco_msg__functions.h
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/actuator_cmds__functions.c
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/actuator_cmds__functions.h
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/mujoco_msg__functions.c
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/mujoco_msg__struct.h
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/actuator_cmds__struct.h
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/to_sim_msg__functions.c
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/to_sim_msg__struct.h
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/to_sim_msg__functions.h
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/to_sim_msg.h
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_generator_c__visibility_control.h
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/mujoco_msg.h
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/actuator_cmds.h
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/environment/library_path.sh
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/environment/library_path.dsv
+[2.386s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_c.so
+[2.386s] -- Set runtime path of "/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_c.so" to ""
+[2.387s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs
+[2.387s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+[2.387s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/actuator_cmds__rosidl_typesupport_fastrtps_c.h
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/mujoco_msg__rosidl_typesupport_fastrtps_c.h
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/to_sim_msg__rosidl_typesupport_fastrtps_c.h
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_c.so
+[2.387s] -- Set runtime path of "/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[2.387s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs
+[2.387s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/to_sim_msg.hpp
+[2.387s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/actuator_cmds__traits.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/mujoco_msg__type_support.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/mujoco_msg__builder.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/mujoco_msg__traits.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/actuator_cmds__builder.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/to_sim_msg__type_support.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/actuator_cmds__type_support.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/to_sim_msg__traits.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/actuator_cmds__struct.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/to_sim_msg__builder.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/to_sim_msg__struct.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/mujoco_msg__struct.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/actuator_cmds.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/mujoco_msg.hpp
+[2.387s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs
+[2.387s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+[2.387s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/actuator_cmds__rosidl_typesupport_fastrtps_cpp.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/dds_fastrtps
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/to_sim_msg__rosidl_typesupport_fastrtps_cpp.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/mujoco_msg__rosidl_typesupport_fastrtps_cpp.hpp
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.387s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_cpp.so
+[2.387s] -- Set runtime path of "/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[2.388s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs
+[2.388s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+[2.388s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/actuator_cmds__type_support.c
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/mujoco_msg__rosidl_typesupport_introspection_c.h
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/actuator_cmds__rosidl_typesupport_introspection_c.h
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/to_sim_msg__type_support.c
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/to_sim_msg__rosidl_typesupport_introspection_c.h
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/mujoco_msg__type_support.c
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_c.so
+[2.388s] -- Set runtime path of "/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_c.so" to ""
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_c.so
+[2.388s] -- Set runtime path of "/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_c.so" to ""
+[2.388s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs
+[2.388s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg
+[2.388s] -- Up-to-date: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/to_sim_msg__rosidl_typesupport_introspection_cpp.hpp
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/mujoco_msg__rosidl_typesupport_introspection_cpp.hpp
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/mujoco_msg__type_support.cpp
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/actuator_cmds__type_support.cpp
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/actuator_cmds__rosidl_typesupport_introspection_cpp.hpp
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/include/custom_msgs/custom_msgs/msg/detail/to_sim_msg__type_support.cpp
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_cpp.so
+[2.388s] -- Set runtime path of "/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_cpp.so
+[2.388s] -- Set runtime path of "/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_cpp.so" to ""
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/environment/pythonpath.sh
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/environment/pythonpath.dsv
+[2.388s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs-0.0.0-py3.10.egg-info
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/libcustom_msgs__rosidl_generator_py.so
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/_custom_msgs_s.ep.rosidl_typesupport_c.c
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/__init__.py
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/msg
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/msg/_actuator_cmds.py
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/msg/_to_sim_msg_s.c
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/msg/_mujoco_msg.py
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/msg/_actuator_cmds_s.c
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/msg/_mujoco_msg_s.c
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/msg/_to_sim_msg.py
+[2.389s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/msg/__init__.py
+[2.422s] Listing '/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs'...
+[2.422s] Compiling '/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/__init__.py'...
+[2.422s] Listing '/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/msg'...
+[2.422s] Compiling '/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/msg/__init__.py'...
+[2.422s] Compiling '/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/msg/_actuator_cmds.py'...
+[2.422s] Compiling '/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/msg/_mujoco_msg.py'...
+[2.422s] Compiling '/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/msg/_to_sim_msg.py'...
+[2.425s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.425s] -- Set runtime path of "/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.425s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.425s] -- Set runtime path of "/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.425s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.426s] -- Set runtime path of "/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/local/lib/python3.10/dist-packages/custom_msgs/custom_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_py.so
+[2.426s] -- Set runtime path of "/home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/lib/libcustom_msgs__rosidl_generator_py.so" to ""
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/msg/ActuatorCmds.idl
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/msg/ToSimMsg.idl
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/msg/MujocoMsg.idl
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/srv/ActuatorCmds.msg
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/srv/ToSimMsg.msg
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/srv/MujocoMsg.msg
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/ament_index/resource_index/package_run_dependencies/custom_msgs
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/ament_index/resource_index/parent_prefix_path/custom_msgs
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/environment/ament_prefix_path.sh
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/environment/ament_prefix_path.dsv
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/environment/path.sh
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/environment/path.dsv
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/local_setup.bash
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/local_setup.sh
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/local_setup.zsh
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/local_setup.dsv
+[2.426s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/package.dsv
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/ament_index/resource_index/packages/custom_msgs
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cExport.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cExport-noconfig.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_cppExport.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cExport.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cExport.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cppExport.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/custom_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_pyExport.cmake
+[2.427s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/export_custom_msgs__rosidl_generator_pyExport-noconfig.cmake
+[2.428s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake-extras.cmake
+[2.428s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.428s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[2.428s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[2.428s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.428s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.428s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.428s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/custom_msgsConfig.cmake
+[2.428s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/cmake/custom_msgsConfig-version.cmake
+[2.428s] -- Installing: /home/huahui/zzy/humaniod_mujoco/src/mj/src/install/custom_msgs/share/custom_msgs/package.xml
+[2.430s] Invoked command in '/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/custom_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/huahui/zzy/humaniod_mujoco/src/mj/src/build/custom_msgs

@@ -1,0 +1,10 @@
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/mujoco_node/CMakeFiles/uninstall.dir
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/mujoco_node/CMakeFiles/mujoco_node_uninstall.dir
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/mujoco_node/CMakeFiles/mujoco_node.dir
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/mujoco_node/CMakeFiles/test.dir
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/mujoco_node/CMakeFiles/edit_cache.dir
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/mujoco_node/CMakeFiles/rebuild_cache.dir
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/mujoco_node/CMakeFiles/list_install_components.dir
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/mujoco_node/CMakeFiles/install.dir
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/mujoco_node/CMakeFiles/install/local.dir
+/home/huahui/zzy/humaniod_mujoco/src/mj/src/build/mujoco_node/CMakeFiles/install/strip.dir
