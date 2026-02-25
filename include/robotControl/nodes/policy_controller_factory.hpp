@@ -4,7 +4,7 @@
 #include "policy_controller_base.hpp"
 #include "policy_ctl_leg_only.hpp"
 #include "policy_ctr_leg_waist.hpp"
-#include "policy_ctr_21dof.hpp"
+
 namespace ovinf {
  
 class PolicyControllerFactory {
@@ -15,9 +15,7 @@ class PolicyControllerFactory {
     std::string controller_type = config["controller_type"].as<std::string>();
     if (controller_type == "LEG_ONLY") {
       return std::make_shared<ovinf::PolicyCtrLegOnly>(robot, config);
-    }    if (controller_type == "21DOF") {
-        return std::make_shared<ovinf::PolicyCtr21DoF>(robot, config);
-      } else if (controller_type == "LEG_WAIST") {
+    } else if (controller_type == "LEG_WAIST") {
       return std::make_shared<ovinf::PolicyCtrLegWaist>(robot, config);
     } else {
       throw std::invalid_argument("Unknown controller type: " +

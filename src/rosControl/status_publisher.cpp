@@ -1,5 +1,5 @@
 #include "status_publisher.hpp"
-#include "robotstatustrans.hpp"
+#include "data_center/DataCenter.h"
 #include "LogDefine.h"
 StatusPublisher::StatusPublisher(rclcpp::Node::SharedPtr node)
     : node_(node)
@@ -18,22 +18,22 @@ StatusPublisher::StatusPublisher(rclcpp::Node::SharedPtr node)
 void StatusPublisher::publish_robot_state()
 {
     //状态信息
-    std::string data_ = RobotStatusTransInstance->Serialize();
+    std::string data_ = DataCenterInstance->Serialize();
     MechineLOG_INFO(data_);
     std_msgs::msg::String msg;
     msg.data = data_;
     robot_pub_->publish(msg);
 
     //报警信息
-    std::string alarm_ = RobotStatusTransInstance->GetRobot_Alarm();
+    std::string alarm_ = DataCenterInstance->GetRobot_Alarm();
     std_msgs::msg::String msg_alarm;
     msg_alarm.data = alarm_;
     RosLOG_ERROR(alarm_);
     alarm_pub_->publish(msg_alarm);
-    RobotStatusTransInstance->SetRobot_Alarm("");
+    DataCenterInstance->SetRobot_Alarm("");
 
     //心跳信息
-    std::string heart_ = RobotStatusTransInstance->GetRobot_Heart();
+    std::string heart_ = DataCenterInstance->GetRobot_Heart();
     std_msgs::msg::String msg_heart;
     msg_heart.data = heart_;
     heart_pub_->publish(msg_heart);

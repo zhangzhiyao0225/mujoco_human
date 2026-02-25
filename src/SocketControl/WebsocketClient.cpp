@@ -2,7 +2,7 @@
 #include "WebModule.h"
 #include "config/RobotConfig.hpp"
 #include <iostream>
-#include <rosControl/robotstatustrans.hpp>
+// #include <rosControl/robotstatustrans.hpp>
 
 struct lws *m_Client_wsi = nullptr;
 static int echo_callback(struct lws *wsi, enum lws_callback_reasons reason, void *user, void *in, size_t len)

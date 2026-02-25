@@ -1,4 +1,4 @@
-#include "robotControl/simulation/MujocoSimulationBridge.h"
+#include "MujocoSimulationBridge.h"
 #include <iostream>
 #include <map>
 #include <string>

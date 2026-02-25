@@ -16,7 +16,7 @@ class PolicyCtr21DoF : public PolicyControllerBase {
   ~PolicyCtr21DoF() = default;
 
   PolicyCtr21DoF(RobotBase<float>::RobotPtr robot)
-      : PolicyControllerBase(robot, "21DoF", YAML::Node()) {}
+      : PolicyControllerBase(robot, "21DOF",YAML::Node()) {}
 
   virtual void WarmUp() final {
     if (counter_++ % decimation_ == 0) {
@@ -38,7 +38,7 @@ class PolicyCtr21DoF : public PolicyControllerBase {
                               .joint_vel = vel_input});
     }
     policy_target_position_ = robot_->Executor()->JointTargetPosition();
-
+    
     // target_pos_filter_->Filter(policy_target_position_);
     // inference_net_->PrintInfo();
   }
@@ -98,16 +98,15 @@ class PolicyCtr21DoF : public PolicyControllerBase {
     }
   }
 
+    virtual YAML::Node const GetCfgNode(YAML::Node const &config)
+    {
+      return config["RobotConfig"]["policy_walking"];
+    }
+
   virtual void Stop() final {
     command_ = VectorT::Zero(3);
     ready_ = false;
   }
-
-  virtual YAML::Node const GetCfgNode(YAML::Node const &config)
-  {
-    return config["RobotConfig"]["policy_walking"];
-  }
-
 };
 
 }  // namespace ovinf

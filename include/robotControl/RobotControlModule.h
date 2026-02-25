@@ -35,7 +35,7 @@ namespace ovinf
 }
 
  using RobotT = ovinf::RobotMyMj;
-//using RobotT = ovinf::RobotReal;
+// using RobotT = ovinf::RobotReal;
 
 using namespace std;
 using namespace bitbot;

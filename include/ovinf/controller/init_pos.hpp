@@ -46,15 +46,16 @@ public:
   void Init() final
   {
     counter_   = 0;
-    ready_     = true;
-
+    
     start_pos_  = robot_->Observer()->JointActualPosition();
     start_time_ = std::chrono::high_resolution_clock::now();
+    
+    // policy_target_position_ = start_pos_;
+    policy_target_position_ = robot_->Executor()->JointTargetPosition();
+    ready_     = true;
 
-    policy_target_position_ = start_pos_;
-
-    std::cout << "[InitPosController] Enter state: "
-              << getStateName() << std::endl;
+    // std::cout << "[InitPosController] Enter state: "
+    //           << getStateName() << ", start: " << start_pos_ << ", act: " << robot_->Observer()->JointActualPosition() << ", target: " << policy_target_position_ << std::endl;
   }
 
   void WarmUp() final {}
@@ -70,15 +71,35 @@ public:
 
     ratio = std::min(1.0f, ratio);
 
+    static bool ok = false;
+    
+    if (!ok)
+    {
+      ok = true;
+      start_pos_ = robot_->Observer()->JointActualPosition();
+      // std::cout << "step init: " << init_pos_ << ", start: " << start_pos_ << ", observer: " << robot_->Observer()->JointActualPosition() << std::endl;
+    }
+
     policy_target_position_ =
         start_pos_ + ratio * (init_pos_ - start_pos_);
-    robot_->Executor()->JointTargetPosition() = (policy_target_position_);
-    if (ratio >= 1.0f)
+
+    // static int count = 0;
+    // if (count ++ < 11)
+    // {
+    //   std::cout << "ratio: " << ratio << ", init: " << init_pos_ << ", start: " << start_pos_ << ", observer: " << robot_->Observer()->JointActualPosition() << ", target: " << policy_target_position_ << std::endl;
+    // }
+    
+    if (set_target)
     {
-      ready_ = false;
-      std::cout << "[InitPosController] Init position reached"
-                << std::endl;
+      robot_->Executor()->JointTargetPosition() = (policy_target_position_);
+      robot_->Executor()->JointTargetPGain() = p_gains_;
+      robot_->Executor()->JointTargetDGain() = d_gains_;
     }
+
+    // std::cout << "LAnklePitchJoint: " << robot_->Observer()->JointActualPosition()[10] * 180 / M_PI
+    //             << " LAnkleRollJoint: " << robot_->Observer()->JointActualPosition()[11] * 180 / M_PI
+    //    << std::endl;
+
   }
 
   void Stop() final { ready_ = false; }

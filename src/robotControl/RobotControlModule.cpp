@@ -1,11 +1,9 @@
 #include "RobotControlModule.h"
 #include "RobotMessageManger.h"
 #include "config/RobotConfig.hpp"
-#include "robotstatustrans.hpp"
+#include "robotControl/data_center/DataCenter.h"
 #include "LogDefine.h"
 #include "state_machine/RobotStateMachine.h"
-#include "nodes/joint_default.h"
-#include "nodes/joint_down.h"
 #include "nodes/joint_passive.h"
 #include "ovinf/controller/init_pos.hpp"
 
@@ -30,7 +28,7 @@ RobotControlModule::RobotControlModule(string name)
     rQos.history().depth = 1;
     sa.subQos.rq = &rQos;
 
-    SIMPLE_INIT_SUB_PTR(subscriber_, RobotData, 21, &sa);
+    SIMPLE_INIT_SUB_PTR(subscriber_, RobotData, 60, &sa);
     subscriber_->Startup();
 
     BackPublisherInitParam pa;
@@ -44,7 +42,7 @@ RobotControlModule::RobotControlModule(string name)
     qos.history().depth = 1;
     pa.pubQos.wq = &qos;
  
-    SIMPLE_INIT_PUB_PTR(publish_, RobotControlCommand, 20, &pa);
+    SIMPLE_INIT_PUB_PTR(publish_, RobotControlCommand, 50, &pa);
 
     publish_->Startup();
 
@@ -58,7 +56,7 @@ RobotControlModule::RobotControlModule(string name)
     registerAllStates();
 
     // 初始化状态机（设置配置目录并进入默认DEFAULT状态）
-    std::string config_dir = "../config/robot_model/";
+    std::string config_dir = "../config/robot_model";
     std::cout << "[RobotControlModule] 开始初始化状态机..." << std::endl;
     RobotStateMachineInstance->initialize(config_dir);
     // 初始化motor数据
@@ -121,16 +119,6 @@ void RobotControlModule::sendMessagePublisher(RobotControlCommand rc)
 {
     if (publish_)
     {
-//         std::array<MotorCommand, 24> motors = rc.motors();
-//         for (size_t i = 0; i < 24; i++)
-//         {
-//             int kp = motors[i].Kp();
-//             int kd = motors[i].Kd();
-//             double pos = motors[i].TargetPosition();
-//             int model_id = motors[i].ModelId();
-//             std::cout << "kp: " << kp << " kd: " << kd << " pos: " << pos << " model_id: " << model_id << std::endl;
-//         }
-
         publish_->PushData(std::move(rc));
     }
 }

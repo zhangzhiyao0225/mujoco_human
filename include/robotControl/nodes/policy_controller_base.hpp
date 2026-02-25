@@ -36,19 +36,19 @@ namespace ovinf
     }
 
     VectorT &GetCommand() { return command_; }
-
+ 
     virtual YAML::Node const GetCfgNode(YAML::Node const &config)
     {
       return config;
     }
-
+ 
     virtual void Init(const std::string &config_path)
     {
 
       YAML::Node node = YAML::LoadFile(config_path);
 
       Init(GetCfgNode(node));
-      (dynamic_cast<ovinf::ControllerBase<float> *>(this))->Init();
+      // (dynamic_cast<ovinf::ControllerBase<float> *>(this))->Init();
 
     }
 
@@ -123,11 +123,11 @@ namespace ovinf
        command_[0] = data.linear_x;
        command_[1] = data.linear_y;
        command_[2] = data.angular_z;
-
+      //  std::cout << "X: "<< command_[0] << " Y: "<< command_[1] << " Z: "<< command_[2] << std::endl;
        WarmOrStep();
 //       robot_->Executor()->ExecuteJointTorque();
        robot_->Executor()->ExecuteJointPosition();
-
+       
     }
 
   protected:

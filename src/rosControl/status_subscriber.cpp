@@ -1,5 +1,5 @@
 #include "status_subscriber.hpp"
-#include "robotstatustrans.hpp"
+#include "data_center/DataCenter.h"
 
 StatusSubscriber::StatusSubscriber(rclcpp::Node::SharedPtr node)
     : node_(node)
@@ -14,7 +14,7 @@ StatusSubscriber::StatusSubscriber(rclcpp::Node::SharedPtr node)
 
 void StatusSubscriber::cmdVelCallback(const geometry_msgs::msg::Twist::SharedPtr msg)
 {
-    RobotStatusTransInstance->UpdateCmdVel(*msg);
+    DataCenterInstance->UpdateCmdVel(*msg);
 }
 
 
@@ -22,5 +22,5 @@ void StatusSubscriber::robotActionCallback(const std_msgs::msg::Int32::SharedPtr
 {
     int action = msg->data;
     
-    RobotStatusTransInstance->UpdateAction(action);
+    DataCenterInstance->UpdateAction(action);
 }

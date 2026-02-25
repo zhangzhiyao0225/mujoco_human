@@ -20,8 +20,6 @@ public:
 
     void setModule(RobotControlModule* module);
 
-    void GetMachineData();
-
     void SetMachineData();
 
     void StartThread();      

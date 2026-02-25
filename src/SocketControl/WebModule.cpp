@@ -1,7 +1,7 @@
 #include "WebModule.h"
 #include "RobotMessageManger.h"
 #include "config/RobotConfig.hpp"
-#include "robotstatustrans.hpp"
+#include "data_center/DataCenter.h"
 #include "LogDefine.h"
 
 RobotWebModule::RobotWebModule(string name)
@@ -68,7 +68,7 @@ void RobotWebModule::robotSendStatus()
 {
     while (true)
     {
-        std::string json = RobotStatusTransInstance->Serialize();
+        std::string json = DataCenterInstance->Serialize();
            
         std::this_thread::sleep_for(std::chrono::milliseconds(500));
     }

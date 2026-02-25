@@ -30,6 +30,16 @@ class RobotReal : public RobotBase<float> {
     ObserverReal() = delete;
     ObserverReal(RobotBase<float>* robot, const YAML::Node& config, DataCenter *dc)
         : ObserverBase(robot, config), dc_(dc) {
+
+                // Create Filter
+      motor_pos_filter_ =
+      FilterFactory::CreateFilter(config["motor_pos_filter"]);
+      motor_vel_filter_ =
+      FilterFactory::CreateFilter(config["motor_vel_filter"]);
+      ang_vel_filter_ = FilterFactory::CreateFilter(config["ang_vel_filter"]);
+      acc_filter_ = FilterFactory::CreateFilter(config["acc_filter"]);
+      eluer_rpy_filter_ = FilterFactory::CreateFilter(config["euler_filter"]);
+
       log_flag_ = config["log_data"].as<bool>();
       if (log_flag_) {
         CreateLog(config);
@@ -40,15 +50,22 @@ class RobotReal : public RobotBase<float> {
 
       auto data = dc_->getMotorStatesData().read();
       for (size_t i = 0; i < motor_size_; ++i) {
-        motor_actual_position_[i] = data[i].CurrentPosition() * robot_->motor_direction_(i, 0);
-        motor_actual_velocity_[i] = data[i].CurrentVelocity() * robot_->motor_direction_(i, 0);
+        motor_actual_position_[i] = data[i].CurrentPosition();
+        motor_actual_velocity_[i] = data[i].CurrentVelocity();
+        motor_actual_current_[i] = data[i].CurrentCurrent();
       }
+
+      motor_actual_position_ =
+      motor_pos_filter_->Filter(motor_actual_position_);
+      motor_actual_velocity_ =
+      motor_vel_filter_->Filter(motor_actual_velocity_);
 
       joint_actual_position_ = motor_actual_position_;
       joint_actual_velocity_ = motor_actual_velocity_;
 
       // Parallel ankle
       if constexpr (true) {
+        
         auto left_joint_pos = realrob->ankles_[LEFT]->ForwardKinematics(
             motor_actual_position_[LAnkleShortMotor],
             motor_actual_position_[LAnkleLongMotor]);
@@ -72,7 +89,8 @@ class RobotReal : public RobotBase<float> {
         joint_actual_velocity_[RAnklePitchJoint] = right_joint_vel(0, 0);
         joint_actual_velocity_[RAnkleRollJoint] = right_joint_vel(1, 0);
 
-        // // Set frontend extra data
+
+        // Set frontend extra data
         // realrob->extra_data_->Set<"LAnklePitchPos">(
         //     joint_actual_position_[LAnklePitchJoint] / M_PI * 180.0);
         // realrob->extra_data_->Set<"LAnkleRollPos">(
@@ -92,18 +110,22 @@ class RobotReal : public RobotBase<float> {
         //     joint_actual_velocity_[RAnkleRollJoint] / M_PI * 180.0);
       }
 
-       auto imu_data = dc_->getIMUDataData().read();
-        euler_rpy_[0] = imu_data.Roll();
-        euler_rpy_[1] = imu_data.Pitch();
-        euler_rpy_[2] = imu_data.Yaw();
+      auto imu_data = dc_->getIMUDataData().read();
 
-        acceleration_[0] = imu_data.A_x();
-        acceleration_[1] = imu_data.A_y();
-        acceleration_[2] = imu_data.A_z();
+      euler_rpy_ = eluer_rpy_filter_->Filter(
+        (VectorT(3) << imu_data.Roll(),
+        imu_data.Pitch(), imu_data.Yaw())
+            .finished());
 
-        angular_velocity_[0] = imu_data.W_x();
-        angular_velocity_[1] = imu_data.W_y();
-        angular_velocity_[2] = imu_data.W_z();
+    acceleration_ = acc_filter_->Filter(
+        (VectorT(3) << imu_data.A_x(), imu_data.A_y(),
+        imu_data.A_z())
+            .finished());
+
+    angular_velocity_ = ang_vel_filter_->Filter(
+        (VectorT(3) << imu_data.W_x(),
+        imu_data.W_y(), imu_data.W_z())
+            .finished());
 
       Eigen::Matrix3f Rwb(
           Eigen::AngleAxisf(euler_rpy_[2], Eigen::Vector3f::UnitZ()) *
@@ -123,6 +145,12 @@ class RobotReal : public RobotBase<float> {
     inline void WriteLog();
 
    private:
+    FilterBase<VectorT>::Ptr motor_pos_filter_;
+    FilterBase<VectorT>::Ptr motor_vel_filter_;
+    FilterBase<VectorT>::Ptr ang_vel_filter_;
+    FilterBase<VectorT>::Ptr acc_filter_;
+    FilterBase<VectorT>::Ptr eluer_rpy_filter_;
+    
     bool log_flag_ = false;
     CsvLogger::Ptr csv_logger_;
     DataCenter *dc_{};
@@ -149,15 +177,16 @@ class RobotReal : public RobotBase<float> {
 
       motor_target_position_ = joint_target_position_;
       motor_target_torque_.setZero();
-
       for (auto const &[joint_name, map_idx] : robot_->joint_names_)
       {
         JointInfo info;
         bool ret = dc_->GetJointInfoByName(joint_name, info);
         if (!ret)
         {
+          // std::cout << "joint_name failed: " << joint_name << std::endl;
           continue;
-        }
+        }else
+          // std::cout << "joint_name su: " << joint_name << std::endl;
 
         joint_target_p_gain_[map_idx] = info.kp;
         joint_target_d_gain_[map_idx] = info.kd;
@@ -165,7 +194,6 @@ class RobotReal : public RobotBase<float> {
       
       motor_target_p_gain_ = joint_target_p_gain_;
       motor_target_d_gain_ = joint_target_d_gain_;
-
       // Left ankle
       if constexpr (true) {
         auto output = realrob->ankles_[LEFT]->PDTargetS2P(
@@ -208,12 +236,11 @@ class RobotReal : public RobotBase<float> {
 
         motor_target_d_gain_[LAnkleShortMotor] = output.parallel_kd(0, 0);
         motor_target_d_gain_[LAnkleLongMotor] = output.parallel_kd(1, 0);
-
+        
         motor_target_torque_[LAnkleShortMotor] =
             output.feedforward_torque(0, 0);
         motor_target_torque_[LAnkleLongMotor] = output.feedforward_torque(1, 0);
       }
-
       // Right ankle
       if constexpr (true) {
         auto output = realrob->ankles_[RIGHT]->PDTargetS2P(
@@ -261,7 +288,6 @@ class RobotReal : public RobotBase<float> {
             output.feedforward_torque(0, 0);
         motor_target_torque_[RAnkleLongMotor] = output.feedforward_torque(1, 0);
       }
-
       ExecuteMotorPosition();
       return true;
     }
@@ -270,39 +296,49 @@ class RobotReal : public RobotBase<float> {
       auto realrob = dynamic_cast<RobotReal*>(robot_);
 
       // motor_target_position_ = joint_target_position_;
-      std::array<MotorCommand, MAX_JOINT_NUM> cd;
+      std::array<MotorCommand, MAX_JOINT_NUM> cd{MotorCommand()};
+      
       for (auto const &[joint_name, map_idx] : robot_->joint_names_)
         {
           JointInfo info;
           bool ret = dc_->GetJointInfoByName(joint_name, info);
-          if (ret)
+          if (info.enable)
           {
-
-            cd[map_idx].TargetPosition((motor_target_position_[map_idx] + info.angle) * info.sign);
+            cd[map_idx].TargetPosition((motor_target_position_[map_idx]  - info.angle) * info.sign );
             cd[map_idx].ModelId(info.model_id);
             cd[map_idx].Kp(motor_target_p_gain_[map_idx]);
             cd[map_idx].Kd(motor_target_d_gain_[map_idx]);
-            // cd[map_idx].Kp(info.kp);
-            // cd[map_idx].Kd(info.kd);
+            
             cd[map_idx].enable(true);
+            cd[map_idx].action(1);
             std::ostringstream oss;
             oss << "model: " << info.model_id
-                << ", target pos: " << (motor_target_position_[map_idx] + info.angle) * info.sign
+                << ", target pos: " << (motor_target_position_[map_idx]  - info.angle) * info.sign
                 << ", dir: " << info.sign
                 << ", name: " << info.name
+                << ", map_index: " << map_idx
                 << ", KP: " << motor_target_p_gain_[map_idx]
-                << ", KD: " << motor_target_d_gain_[map_idx]
-            << ", KP_info: " << info.kp
-            << ", KD_info: " << info.kd;
+                << ", KD: " << motor_target_d_gain_[map_idx];
+            // << ", LAnkleShortMotor pos : " << motor_target_position_[LAnkleShortMotor]
+            // << ", RAnkleLongMotor Pos: " << motor_target_position_[RAnkleLongMotor]
+            // << ", LAnkleShortMotor KP : " <<  motor_target_p_gain_[LAnkleShortMotor] << " KD: " << motor_target_d_gain_[LAnkleShortMotor]
+            // << ", LAnkleLongMotor KP : " <<  motor_target_p_gain_[LAnkleLongMotor] << " KD: " << motor_target_d_gain_[LAnkleLongMotor]
+            // << ", RAnkleShortMotor KP: " << motor_target_p_gain_[RAnkleShortMotor] << " KD: " << motor_target_d_gain_[RAnkleShortMotor] 
+            // << ", RAnkleLongMotor KP: " << motor_target_p_gain_[RAnkleLongMotor] << " KD: " << motor_target_d_gain_[RAnkleLongMotor] ;
             std::string log_str = oss.str();
-            std::cout << log_str << std::endl;
+            // std::cout << log_str << std::endl;
             TaskLOG_INFO(log_str);
+          }else
+          {
+            cd[map_idx].ModelId(info.model_id);
+            cd[map_idx].action(1);
           }
         }
 
+
         dc_->getMotorCommandsData().write(std::move(cd));
 
-      // // Set target
+      // Set target
       // for (size_t i = 0; i < motor_size_; ++i) {
       //   realrob->motors_[i]->SetTargetTorque(motor_target_torque_[i] *
       //                                          robot_->motor_direction_(i, 0));
@@ -318,32 +354,33 @@ class RobotReal : public RobotBase<float> {
       // Deprecated
       std::cerr << "ExecuteMotorTorque is deprecated." << std::endl;
 
-      // auto realrob = dynamic_cast<RobotReal*>(robot_);
-      // for (size_t i = 0; i < motor_size_; ++i) {
-      //   // Torque limit
-      //   if (motor_target_torque_[i] > torque_limit_[i]) {
-      //     motor_target_torque_[i] = torque_limit_[i];
-      //   } else if (motor_target_torque_[i] < -torque_limit_[i]) {
-      //     motor_target_torque_[i] = -torque_limit_[i];
-      //   }
+      auto realrob = dynamic_cast<RobotReal*>(robot_);
+      for (size_t i = 0; i < motor_size_; ++i) {
+        // Torque limit
+        if (motor_target_torque_[i] > torque_limit_[i]) {
+          motor_target_torque_[i] = torque_limit_[i];
+        } else if (motor_target_torque_[i] < -torque_limit_[i]) {
+          motor_target_torque_[i] = -torque_limit_[i];
+        }
 
-      //   // Position limit
-      //   if (robot_->Observer()->MotorActualPosition()[i] >
-      //       motor_upper_limit_[i]) {
-      //     motor_target_torque_[i] = 0.0;
-      //   } else if (robot_->Observer()->MotorActualPosition()[i] <
-      //              motor_lower_limit_[i]) {
-      //     motor_target_torque_[i] = 0.0;
-      //   }
-      // }
+        // Position limit
+        if (robot_->Observer()->MotorActualPosition()[i] >
+            motor_upper_limit_[i]) {
+          motor_target_torque_[i] = 0.0;
+        } else if (robot_->Observer()->MotorActualPosition()[i] <
+                   motor_lower_limit_[i]) {
+          motor_target_torque_[i] = 0.0;
+        }
+      }
 
-      // // Set target
+      // Set target
       // for (size_t i = 0; i < motor_size_; ++i) {
       //   realrob->motors_[i]->SetTargetTorque(motor_target_torque_[i] *
       //                                          robot_->motor_direction_(i, 0));
       //   realrob->motors_[i]->SetTargetPosition(
       //       motor_target_position_[i] * robot_->motor_direction_(i, 0));
       // }
+      
       return true;
     }
 
@@ -499,6 +536,11 @@ void RobotReal::ObserverReal::CreateLog(YAML::Node const& config) {
     headers.push_back("joint_target_torque_" + std::to_string(i));
   }
 
+  // Joint target torque
+  for (size_t i = 0; i < joint_size_; ++i) {
+    headers.push_back("joint_estimated_torque_" + std::to_string(i));
+  }
+
   // Acc
   headers.push_back("acc_x");
   headers.push_back("acc_y");
@@ -525,29 +567,31 @@ void RobotReal::ObserverReal::CreateLog(YAML::Node const& config) {
 void RobotReal::ObserverReal::WriteLog() {
   std::vector<CsvLogger::Number> datas;
 
+  const double dr = 180.0 / M_PI;
+
   // Motor actual pos
   for (size_t i = 0; i < motor_size_; ++i) {
-    datas.push_back(motor_actual_position_[i]);
+    datas.push_back(motor_actual_position_[i] * dr);
   }
 
   // Motor actual vel
   for (size_t i = 0; i < motor_size_; ++i) {
-    datas.push_back(motor_actual_velocity_[i]);
+    datas.push_back(motor_actual_velocity_[i] * dr);
   }
 
   // Joint actual pos
   for (size_t i = 0; i < joint_size_; ++i) {
-    datas.push_back(joint_actual_position_[i]);
+    datas.push_back(joint_actual_position_[i] * dr);
   }
 
   // Joint actual vel
   for (size_t i = 0; i < joint_size_; ++i) {
-    datas.push_back(joint_actual_velocity_[i]);
+    datas.push_back(joint_actual_velocity_[i] * dr);
   }
 
   // Motor target pos
   for (size_t i = 0; i < motor_size_; ++i) {
-    datas.push_back(robot_->Executor()->MotorTargetPosition()[i]);
+    datas.push_back(robot_->Executor()->MotorTargetPosition()[i] * dr);
   }
 
   // Motor target torque
@@ -557,12 +601,19 @@ void RobotReal::ObserverReal::WriteLog() {
 
   // Joint target pos
   for (size_t i = 0; i < joint_size_; ++i) {
-    datas.push_back(robot_->Executor()->JointTargetPosition()[i]);
+    datas.push_back(robot_->Executor()->JointTargetPosition()[i] * dr);
   }
 
   // Joint target torque
   for (size_t i = 0; i < joint_size_; ++i) {
     datas.push_back(robot_->Executor()->JointTargetTorque()[i]);
+  }
+  
+  
+  JointInfo info;
+  for (size_t i = 0; i < joint_size_; ++i) {
+    dc_->GetJointInfoByIndex(i, info);
+    datas.push_back(robot_->Observer()->MotorActualCurrent()[i] * 2.1);
   }
 
   // Acc

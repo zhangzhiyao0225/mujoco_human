@@ -40,7 +40,7 @@ enum MotorIdx {
 
   RShoulderPitchMotor = 18,
   RShoulderRollMotor = 19,
-  RShoulderYawMotor = 21,
+  RShoulderYawMotor = 20,
   RElbowPitchMotor = 21,
   RElbowYawMotor = 22,
 

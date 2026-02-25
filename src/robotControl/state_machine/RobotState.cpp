@@ -7,6 +7,7 @@
 #include <iostream>
 #include <filesystem>
 #include <yaml-cpp/yaml.h>
+#include "controller/controller_base.hpp"
 
 RobotStateMachine::RobotStateMachine()
     : current_state_id_(ControlStateMachineID::INVALID)
@@ -21,6 +22,7 @@ void RobotStateMachine::registerState(ControlStateMachineID state_id, std::share
 void RobotStateMachine::initialize(const std::string &config_dir)
 {
     config_dir_ = config_dir;
+
     for (auto &kv : states_)
     {
         std::string config_path = getConfigPath(kv.first, config_dir_);
@@ -41,6 +43,7 @@ bool RobotStateMachine::switchToState(ControlStateMachineID target_state_id)
     // 如果目标状态就是当前状态，直接返回
     if (current_state_id_ == target_state_id)
     {
+        std::cout << "cur: " << (int)current_state_id_ << ", target: " << (int)target_state_id << std::endl;
         return true;
     }
 
@@ -149,8 +152,11 @@ bool RobotStateMachine::switchToState(ControlStateMachineID target_state_id)
     // 初始化新状态
     try
     {
-        std::string config_path = getConfigPath(target_state_id, config_dir_);
-        target_state->Init(config_path);
+        auto state = dynamic_cast<ovinf::ControllerBase<float> *>(target_state.get());
+        if (state)
+        {
+            state->Init();
+        }
     }
     catch (const std::exception &e)
     {
@@ -159,7 +165,8 @@ bool RobotStateMachine::switchToState(ControlStateMachineID target_state_id)
         current_state_id_ = old_state_id;
         return false;
     }
-//    if(old_state_id != current_state_id_)
+
+    //    if(old_state_id != current_state_id_)
     {
         // 更新数据中心的状态机编号（只有在Init成功后才更新）
         DataCenterInstance->updateStateMachineID(target_state_id);
@@ -199,15 +206,15 @@ void RobotStateMachine::run()
     {
         // 调用 switchToState 进行状态切换
         // switchToState 内部会更新数据中心的 state_machine_id_，所以这里不需要额外处理
-        if (switchToState(data_center_state))
+        if (!switchToState(data_center_state))
         {
-            // 切换成功，下一周期会执行新状态
+            // 如果切换失败，数据中心的 state_machine_id_ 保持不变，下一周期会重试
+            return; // 切换后直接返回，下一周期再执行新状态
         }
-        // 如果切换失败，数据中心的 state_machine_id_ 保持不变，下一周期会重试
-        return; // 切换后直接返回，下一周期再执行新状态
+        // 切换成功，下一周期会执行新状态
     }
 
-    // 执行当前状态的逻辑
+        // 执行当前状态的逻辑
     if (current_state_id_ == ControlStateMachineID::INVALID)
     {
         return;
@@ -221,10 +228,19 @@ void RobotStateMachine::run()
     auto current_state = states_[current_state_id_];
 
     // 执行状态逻辑
+    // auto d1 = std::chrono::high_resolution_clock::now();
     current_state->Execute();
+    // auto d2 = std::chrono::high_resolution_clock::now();
 
     // 输出状态结果
     current_state->Output();
+
+    // auto d3 = std::chrono::high_resolution_clock::now();
+    // auto c1 = std::chrono::duration_cast<std::chrono::microseconds>(d2 - d1);
+    // auto c2 = std::chrono::duration_cast<std::chrono::microseconds>(d3 - d2);
+
+    // std::cout << "c1: " << c1.count() << ", c2: " << c2.count() << std::endl;
+
 }
 
 bool RobotStateMachine::canSwitchTo(ControlStateMachineID target_state_id) const
@@ -314,8 +330,7 @@ std::string RobotStateMachine::getConfigPath(ControlStateMachineID state_id, con
 {
     const std::string filename = (state_id == ControlStateMachineID::PASSIVE) ? "passive.yaml" : "robot.yaml";
 
-    std::filesystem::path config_path =
-        std::filesystem::path(config_dir) / filename;
+    std::filesystem::path config_path = std::filesystem::path(config_dir) / filename;
 
     std::cout << "Yaml: " << config_path.string() << std::endl;
 
@@ -379,7 +394,8 @@ void RobotStateMachine::loadMotorDirectionFromYamlFile(const std::string &yaml_p
         info.kd = joint_cfg["kd"].as<float>();
         info.name = joint_name;
         info.index = index;
-        info.angle = joint_cfg["ang"].as<float>();
+        info.angle = joint_cfg["ang"].as<double>();
+        info.enable = joint_cfg["enable"].as<int>();
         DataCenterInstance->WriteJointInfoByIndex(index,info);
         std::cout << "[JointMap] "
                   << info.name
@@ -387,6 +403,7 @@ void RobotStateMachine::loadMotorDirectionFromYamlFile(const std::string &yaml_p
                   << ", sign=" << info.sign
                   << ", index=" << info.index
                      << ", ang=" << info.angle
+                     << ", enable=" << info.enable
                   << std::endl;
 
         ++index;

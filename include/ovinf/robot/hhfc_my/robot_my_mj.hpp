@@ -147,21 +147,21 @@ namespace ovinf
           if (ret)
           {
 
-            cd[map_idx].TargetPosition((motor_target_position_[map_idx]) * info.sign);
+            cd[map_idx].TargetPosition((motor_target_position_[map_idx] + info.angle) * info.sign);
             cd[map_idx].ModelId(info.model_id);
             cd[map_idx].Kp(info.kp);
             cd[map_idx].Kd(info.kd);
             cd[map_idx].enable(true);
             std::ostringstream oss;
             oss << "model: " << info.model_id
-                << ", target pos: " << (motor_target_position_[map_idx]) * info.sign
+                << ", target pos: " << (motor_target_position_[map_idx] + info.angle) * info.sign
                 << ", dir: " << info.sign
                 << ", name: " << info.name
                 << ", KP: " << info.kp
                 << ", KD: " << info.kd;
 
             std::string log_str = oss.str();
-            // std::cout << log_str << std::endl;
+            std::cout << log_str << std::endl;
             TaskLOG_INFO(log_str);
           }
         }

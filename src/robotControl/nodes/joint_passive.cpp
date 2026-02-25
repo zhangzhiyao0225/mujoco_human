@@ -4,7 +4,6 @@
 #include <fstream>
 #include <iostream>
 #include <array>
-#include "robotstatustrans.hpp"
 #include "LogDefine.h"
 
 JointPassive::JointPassive()
@@ -23,7 +22,7 @@ void JointPassive::Init(const std::string& config_path)
     if (joint_num_ == 0 || joint_num_ > MAX_JOINT_NUM)
     {
         std::cerr << "[JointPassive] 警告：关节数量异常: " << joint_num_ << "，使用默认值" << DEFAULT_JOINT_NUM << std::endl;
-        RobotStatusTransInstance->SetRobot_Alarm("[JointPassive] 警告：关节数量异常!");
+        DataCenterInstance->SetRobot_Alarm("[JointPassive] 警告：关节数量异常!");
         joint_num_ = DEFAULT_JOINT_NUM;
     }
     
@@ -62,13 +61,13 @@ void JointPassive::Init(const std::string& config_path)
         catch (const YAML::Exception& e)
         {
             std::cerr << "[JointPassive] YAML解析错误: " << e.what() << std::endl;
-            RobotStatusTransInstance->SetRobot_Alarm("[JointPassive] YAML解析错误!");
+            DataCenterInstance->SetRobot_Alarm("[JointPassive] YAML解析错误!");
             std::cerr << "[JointPassive] 使用默认配置" << std::endl;
         }
         catch (const std::exception& e)
         {
             std::cerr << "[JointPassive] 配置文件解析失败: " << e.what() << std::endl;
-            RobotStatusTransInstance->SetRobot_Alarm("[JointPassive] 配置文件解析失败!");
+            DataCenterInstance->SetRobot_Alarm("[JointPassive] 配置文件解析失败!");
             std::cerr << "[JointPassive] 使用默认配置" << std::endl;
         }
     }

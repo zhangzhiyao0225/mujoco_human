@@ -1,0 +1,14 @@
+Source: wuhan
+Section: utils
+Priority: optional
+Maintainer: huahui <your_email@example.com>
+Build-Depends: debhelper (>= 12), cmake, g++
+Standards-Version: 4.5.0
+Homepage: https://github.com/wuhan
+Vcs-Git: https://github.com/wuhan.git
+Vcs-Browser: https://github.com/wuhan
+
+Package: wuhan
+Architecture: amd64
+Depends: ${shlibs:Depends}, ${misc:Depends}, libopencv-dev, librealsense2-dev, libffmpeg-dev
+Description: Your project description goes here.

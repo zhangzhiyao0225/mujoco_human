@@ -1,3 +1,7 @@
+
+#ifndef DATACENTER_H
+#define DATACENTER_H
+
 #pragma once
 
 #include "robotControl/data_center/ThreadSafeData.h"
@@ -10,6 +14,9 @@
 #include <map>
 #include <iostream>
 #include <unordered_map>
+#include "Sigleton.h"
+#include "PublicDefine.h"
+#include "geometry_msgs/msg/twist.hpp"
 
 /**
  * @brief 最大关节数量（由DDS协议定义，数组大小固定）
@@ -58,8 +65,10 @@ struct JointInfo
     int kp;
     float kd;
     int index;          // 在 joint_names_ 里的顺序
-    float angle;        // 初始角度
+    double angle;        // 初始角度
+    int enable;           
 };
+
 
 /**
  * @brief 数据中心类
@@ -187,11 +196,24 @@ public:
 //                                 int& model_id) const;
 
     bool GetJointInfoByName(const std::string& name, JointInfo& out_info);
+    bool GetJointInfoByModelID(const int model_id, JointInfo& out_info);
+    bool GetJointInfoByIndex(const int index, JointInfo& out_info);
     bool WriteJointInfoByIndex(int index, JointInfo info);
+
 public:
-    bool state_make = false;
     // joint_name -> model_id
     ThreadSafeData<std::unordered_map<std::string, int>> joint_name_to_model_id;
+
+    _PROPERTY(std::string , Robot_Alarm, "")
+    _PROPERTY(std::string , Robot_Heart, "OFF-Line")
+
+public:
+    std::string Serialize();
+    void UpdateCmdVel(const geometry_msgs::msg::Twist &msg);
+    void UpdateAction(const int msg);
+    void StoreRobotData(RobotData &&robot_data);
+private:
+    void UpdateIMU_Waist(IMUData &imu);
 private:
     // 线程安全的数据存储
     ThreadSafeData<std::array<MotorState, MAX_JOINT_NUM>> motor_states_;     // 关节状态数组
@@ -204,12 +226,13 @@ private:
 //    // model_id -> sign
 //    ThreadSafeData<std::array<int, MAX_JOINT_NUM>> motor_sign;
 //    // index -> model_id
-//    ThreadSafeData<std::array<int, MAX_JOINT_NUM>> motor_model_id;
-    ThreadSafeData<std::array<JointInfo,MAX_JOINT_NUM>> motor_model_id;
-    std::unordered_map<std::string, int> joint_name_to_index;
 
+    std::array<JointInfo,MAX_JOINT_NUM> motor_models_;
+    std::unordered_map<std::string, int> joint_name_to_index;
 };
 
 // 全局单例访问宏（前向声明，避免循环依赖）
 class DataCenter;
 #define DataCenterInstance Sigleton<DataCenter>::Instance()
+
+#endif // DATACENTER_H
