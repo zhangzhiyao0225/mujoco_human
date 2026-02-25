@@ -8,12 +8,6 @@ static RobotMessageManger manage;
 
 int main()
 {
-    //初始化配置
-    RobotconfigInstance->serial("../config/config.json");
-
-    // 初始化线程池
-    ThreadPoolInstance->setThreadCount(10);
-
     //init ros
     std::shared_ptr<RosStatusBridge> ros_bridge = std::make_shared<RosStatusBridge>();
 
@@ -30,5 +24,6 @@ int main()
     {
         std::this_thread::sleep_for(std::chrono::milliseconds(200));
     }
+    
     return 0;
 }

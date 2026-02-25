@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "custom_msgs__py",
+		"source" : "/home/huahui/zzy/robot_control/mujoco_human/src/mj/build/custom_msgs/custom_msgs__py"
+	}
+}

@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-1c3d4ed649ffaa42fe92.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "RobotControl",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "RobotControl_Dog::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-RobotControl_Dog-05b15f4b5e5c4c6892be.json",
+					"name" : "RobotControl_Dog",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "RobotControl_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-RobotControl_uninstall-3ba4f0c7e386f007b61f.json",
+					"name" : "RobotControl_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mujoco_simulation_bridge::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mujoco_simulation_bridge-55b9f604a44cd4c7240f.json",
+					"name" : "mujoco_simulation_bridge",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotcore::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotcore-9afee8f68fe56a22967d.json",
+					"name" : "robotcore",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-f5bb592611bc6867cdd3.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/huahui/zzy/robot_control/mujoco_human/build",
+		"source" : "/home/huahui/zzy/robot_control/mujoco_human"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

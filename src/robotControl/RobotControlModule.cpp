@@ -58,7 +58,7 @@ RobotControlModule::RobotControlModule(string name)
     registerAllStates();
 
     // 初始化状态机（设置配置目录并进入默认DEFAULT状态）
-    std::string config_dir = "../config/robot_control/";
+    std::string config_dir = "../config/robot_model/";
     std::cout << "[RobotControlModule] 开始初始化状态机..." << std::endl;
     RobotStateMachineInstance->initialize(config_dir);
     // 初始化motor数据

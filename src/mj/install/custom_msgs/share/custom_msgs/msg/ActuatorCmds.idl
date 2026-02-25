@@ -1,0 +1,36 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from custom_msgs/srv/ActuatorCmds.msg
+// generated code does not contain a copyright notice
+
+
+module custom_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "custom_msgs/msg/ActuatorCmds.msg")
+    struct ActuatorCmds {
+      @verbatim (language="comment", text=
+        "每个执行器的名字，对应 MuJoCo 里面 actuator 的 name")
+      sequence<string> actuators_name;
+
+      @verbatim (language="comment", text=
+        "目标关节位置/速度")
+      sequence<double> pos;
+
+      sequence<double> vel;
+
+      @verbatim (language="comment", text=
+        "PD 参数")
+      sequence<double> kp;
+
+      sequence<double> kd;
+
+      @verbatim (language="comment", text=
+        "额外扭矩偏置")
+      sequence<double> torque;
+
+      @verbatim (language="comment", text=
+        "力矩限幅（逐关节）")
+      sequence<double> torque_limit;
+    };
+  };
+};

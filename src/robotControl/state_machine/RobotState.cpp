@@ -312,37 +312,13 @@ std::string RobotStateMachine::getStateName(ControlStateMachineID state_id) cons
 
 std::string RobotStateMachine::getConfigPath(ControlStateMachineID state_id, const std::string &config_dir) const
 {
-    std::string filename;
+    const std::string filename = (state_id == ControlStateMachineID::PASSIVE) ? "passive.yaml" : "robot.yaml";
 
-    switch (state_id)
-    {
-    case ControlStateMachineID::PASSIVE:
-        filename = "passive.yaml";
-        break;
-    case ControlStateMachineID::DEFAULT:
-        filename = "init.yaml";
-        break;
-    case ControlStateMachineID::DOWN:
-        filename = "down.yaml";
-        break;
-    case ControlStateMachineID::TEST:
-        filename = "test.yaml";
-        break;
-    case ControlStateMachineID::RL_Walk_CONTROL:
-        filename = "walk.yaml";
-        break;
-    case ControlStateMachineID::RL_Stant_CONTROL:
-        filename = "stand.yaml";
-        break;
-    default:
-        filename = "passive.yaml";
-        break;
-    }
+    std::filesystem::path config_path =
+        std::filesystem::path(config_dir) / filename;
 
-    // 构建完整路径
-    std::filesystem::path config_path(config_dir);
-    config_path /= filename;
-    std::cout << "Yaml: " << filename << std::endl;
+    std::cout << "Yaml: " << config_path.string() << std::endl;
+
     return config_path.string();
 }
 

@@ -1,0 +1,1067 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "RobotControl_Dog"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"install",
+			"link_directories",
+			"target_link_libraries",
+			"target_compile_options",
+			"add_compile_definitions",
+			"include_directories"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 298,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 327,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 228,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 301,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 306,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 292,
+				"parent" : 0
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 46,
+				"parent" : 0
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 50,
+				"parent" : 0
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 72,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-fPIE"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-g"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-rdynamic"
+				},
+				{
+					"backtrace" : 4,
+					"fragment" : "-Wno-error=deprecated-declarations"
+				},
+				{
+					"fragment" : "-std=gnu++20"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 6,
+					"define" : "EIGEN_DONT_ALIGN_STATICALLY"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "EIGEN_DONT_VECTORIZE"
+				},
+				{
+					"backtrace" : 4,
+					"define" : "FOONATHAN_MEMORY=1"
+				},
+				{
+					"backtrace" : 4,
+					"define" : "FOONATHAN_MEMORY_VERSION_MAJOR=0"
+				},
+				{
+					"backtrace" : 4,
+					"define" : "FOONATHAN_MEMORY_VERSION_MINOR=7"
+				},
+				{
+					"backtrace" : 4,
+					"define" : "FOONATHAN_MEMORY_VERSION_PATCH=1"
+				},
+				{
+					"backtrace" : 4,
+					"define" : "IE_THREAD=IE_THREAD_TBB"
+				},
+				{
+					"backtrace" : 4,
+					"define" : "OV_THREAD=OV_THREAD_TBB"
+				},
+				{
+					"backtrace" : 4,
+					"define" : "TBB_PREVIEW_WAITING_FOR_WORKERS=1"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 7,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/ovinf-src/include"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/public"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/spdlog"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/logControl"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/thread"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/nlohmann"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/config"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/BusMessage"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/rosControl"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/usr/include/eigen3"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/readerwriterqueue"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/ovinf"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/webSocket"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/http"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/SocketControl"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/robotControl"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/pugixml"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/src/mj/install/custom_msgs/include/custom_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/actionlib_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/action_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/action_tutorials_interfaces"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/ament_index_cpp"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/angles"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/behaviortree_cpp_v3"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/bond"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/bondcpp"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/builtin_interfaces"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/camera_calibration_parsers"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/camera_info_manager"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/class_loader"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/composition_interfaces"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/costmap_queue"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/cv_bridge"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/depthimage_to_laserscan"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/diagnostic_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/diagnostic_updater"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/dwb_core"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/dwb_critics"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/dwb_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/dwb_plugins"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/example_interfaces"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/gazebo_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/gazebo_plugins"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/gazebo_ros"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/geometry_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/image_geometry"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/image_tools"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/image_transport"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/interactive_markers"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/intra_process_demo"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/joy"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/karto_sdk"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/kdl_parser"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/keyboard_handler"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/laser_geometry"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/libstatistics_collector"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/libyaml_vendor"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/lifecycle_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/logging_demo"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/map_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/message_filters"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/moodycamel"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_amcl"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_behaviors"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_behavior_tree"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_bt_navigator"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_collision_monitor"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_constrained_smoother"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_controller"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_core"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_costmap_2d"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav_2d_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav_2d_utils"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_lifecycle_manager"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_map_server"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_mppi_controller"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_navfn_planner"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_planner"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_regulated_pure_pursuit_controller"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_rotation_shim_controller"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_rviz_plugins"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_smac_planner"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_smoother"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_theta_star_planner"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_util"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_velocity_smoother"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_voxel_grid"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav2_waypoint_follower"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/nav_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/ompl-1.6"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/pcl_conversions"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/pcl_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/pcl_ros"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/pendulum_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/pluginlib"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/qt_gui_cpp"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rcl"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rcl_action"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rclcpp"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rclcpp_action"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rclcpp_components"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rclcpp_lifecycle"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rcl_interfaces"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rcl_lifecycle"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rcl_logging_interface"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rcl_yaml_param_parser"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rcpputils"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rcutils"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rmw"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rmw_dds_common"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rmw_fastrtps_cpp"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rmw_fastrtps_shared_cpp"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/robot_state_publisher"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosbag2_compression"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosbag2_compression_zstd"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosbag2_cpp"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosbag2_interfaces"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosbag2_storage"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosbag2_storage_default_plugins"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosbag2_transport"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosgraph_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosidl_runtime_c"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosidl_runtime_cpp"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosidl_typesupport_c"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosidl_typesupport_cpp"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosidl_typesupport_fastrtps_c"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosidl_typesupport_fastrtps_cpp"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosidl_typesupport_interface"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosidl_typesupport_introspection_c"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rosidl_typesupport_introspection_cpp"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rqt_gui_cpp"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rqt_image_view"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rttest"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rviz_common"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rviz_default_plugins"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/rviz_rendering"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/sensor_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/shape_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/slam_toolbox"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/smclib"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/statistics_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/std_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/std_srvs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/stereo_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/teleop_twist_joy"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/test_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/tf2"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/tf2_bullet"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/tf2_eigen"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/tf2_eigen_kdl"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/tf2_geometry_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/tf2_kdl"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/tf2_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/tf2_ros"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/tf2_sensor_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/tlsf"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/tlsf_cpp"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/tracetools"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/trajectory_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/turtlebot3_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/turtlesim"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/unique_identifier_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/urdf"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/urdfdom"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/urdfdom_headers"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/urdf_parser_plugin"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/opt/ros/humble/include/visualization_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"isSystem" : true,
+					"path" : "/opt/ros/humble/include/fastcdr"
+				},
+				{
+					"backtrace" : 9,
+					"isSystem" : true,
+					"path" : "/opt/ros/humble/include/fastrtps"
+				},
+				{
+					"backtrace" : 9,
+					"isSystem" : true,
+					"path" : "/opt/ros/humble/include/foonathan_memory"
+				},
+				{
+					"backtrace" : 4,
+					"isSystem" : true,
+					"path" : "/home/huahui/zzy/robot_control/mujoco_human/include/l_openvino_toolkit_ubuntu22_2024.0.0.14509.34caeefd078_x86_64/runtime/include"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					4,
+					4
+				],
+				"standard" : "20"
+			},
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "robotcore::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "RobotControl_Dog::@6890427a1f51a3e7e1df",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 2,
+				"path" : "/home/huahui/zzy/robot_control/mujoco_human/bin"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "/home/huahui/zzy/robot_control/mujoco_human/bin"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-L/opt/ros/humble/lib",
+				"role" : "libraryPath"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-L/usr/local/lib",
+				"role" : "libraryPath"
+			},
+			{
+				"fragment" : "-Wl,-rpath,/opt/ros/humble/lib:/usr/local/lib:/home/huahui/zzy/robot_control/mujoco_human/build:/home/huahui/zzy/robot_control/mujoco_human/include/l_openvino_toolkit_ubuntu22_2024.0.0.14509.34caeefd078_x86_64/runtime/lib/intel64:/home/huahui/zzy/robot_control/mujoco_human/lib/websocket:/home/huahui/zzy/robot_control/mujoco_human/lib/dds:/home/huahui/zzy/robot_control/mujoco_human/src/mj/src/custom_msgs/install/custom_msgs/lib:",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "librobotcore.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lruckig",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "../include/l_openvino_toolkit_ubuntu22_2024.0.0.14509.34caeefd078_x86_64/runtime/lib/intel64/libopenvino.so.2024.0.0",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libyaml-cpp.so.0.7.0",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "../lib/websocket/libwebsockets.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "../lib/dds/libsoem.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "../lib/dds/librobot_ethercat.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "../lib/dds/libbitbot.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lrclcpp",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lsensor_msgs__rosidl_typesupport_cpp",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lnav_msgs__rosidl_typesupport_cpp",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lgeometry_msgs__rosidl_typesupport_cpp",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-llibstatistics_collector",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lrcl",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lstatistics_msgs__rosidl_typesupport_cpp",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-ltracetools",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lrmw",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lrcutils",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lstd_msgs__rosidl_typesupport_cpp",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/opt/ros/humble/lib/libfastrtps.so.2.6.10",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/opt/ros/humble/lib/libfoonathan_memory-0.7.1.a",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lpthread",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-ldl",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libtinyxml2.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lpthread",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-ldl",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libtinyxml2.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libssl.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libcrypto.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lrt",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/opt/ros/humble/lib/libfastcdr.so.1.0.24",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "../src/mj/src/custom_msgs/install/custom_msgs/lib/libcustom_msgs__rosidl_typesupport_cpp.so",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "RobotControl_Dog",
+	"nameOnDisk" : "RobotControl_Dog",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/main.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

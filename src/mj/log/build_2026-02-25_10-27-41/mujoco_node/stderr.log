@@ -1,0 +1,5 @@
+[31mCMake Error at CMakeLists.txt:47 (message):
+  MuJoCo not found.  请检查 MUJOCO_ROOT
+  路径是否正确：/home/huahui/zzy/huahui/mujoco-3.2.7
+
+[0m

@@ -1,0 +1,8 @@
+{
+  "package_name": "custom_msgs",
+  "non_idl_tuples": [
+    "/home/huahui/zzy/robot_control/mujoco_human/src/mj/src/custom_msgs:srv/ActuatorCmds.msg",
+    "/home/huahui/zzy/robot_control/mujoco_human/src/mj/src/custom_msgs:srv/ToSimMsg.msg",
+    "/home/huahui/zzy/robot_control/mujoco_human/src/mj/src/custom_msgs:srv/MujocoMsg.msg"
+  ]
+}
