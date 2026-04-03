@@ -22,7 +22,7 @@ class FilterBase {
   constexpr FilterBase(YAML::Node const &config) {
     if constexpr (is_eigen_vector_v<T>) {
       // dimension_ is read from the YAML file
-      dimension_ = -1;
+      dimension_ = 0;
       first_input_ = true;
     } else {
       this->dimension_ = 1;

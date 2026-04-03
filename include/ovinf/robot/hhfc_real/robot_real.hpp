@@ -636,6 +636,10 @@ void RobotReal::ObserverReal::WriteLog() {
   datas.push_back(proj_gravity_[1]);
   datas.push_back(proj_gravity_[2]);
 
+  // Update extra data for datacenter
+  std::cout << "Update robot external data: " << datas.size() << " values"   << std::endl;
+  dc_->UpdateRobotExternalData(datas);
+
   csv_logger_->Write(datas);
 }
 

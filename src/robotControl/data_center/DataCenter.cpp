@@ -51,7 +51,7 @@ DataCenter::DataCenter()
 
 void DataCenter::updateStateMachineID(ControlStateMachineID state_id)
 {
-    if(state_machine_id_.read() != state_id)
+    if (state_machine_id_.read() != state_id)
     {
         state_machine_id_.write(state_id);
     }
@@ -82,10 +82,10 @@ void DataCenter::updateVelocityCommand(double linear_x, double angular_z, double
 
 // ========== 电机方向相关接口实现 ==========
 
-//void DataCenter::updateMotorSign(int motor_id, int direction)
+// void DataCenter::updateMotorSign(int motor_id, int direction)
 //{
-//    if (motor_id < 0 || motor_id >= MAX_JOINT_NUM)
-//        throw std::out_of_range("motor_id out of range");
+//     if (motor_id < 0 || motor_id >= MAX_JOINT_NUM)
+//         throw std::out_of_range("motor_id out of range");
 
 //    if (direction != 1 && direction != -1)
 //        throw std::runtime_error("direction must be +1 or -1");
@@ -95,21 +95,20 @@ void DataCenter::updateVelocityCommand(double linear_x, double angular_z, double
 //    motor_sign.write(sign_arr);           // 整体写回
 //}
 
-
-//bool DataCenter::getMotorDirection(int motor_id, int &direction) const
+// bool DataCenter::getMotorDirection(int motor_id, int &direction) const
 //{
-//    if (motor_id < 0 || motor_id >= MAX_JOINT_NUM)
-//        return false;
+//     if (motor_id < 0 || motor_id >= MAX_JOINT_NUM)
+//         return false;
 
 //    auto sign_arr = motor_sign.read();    // 拷贝
 //    direction = sign_arr[motor_id];
 //    return true;
 //}
 
-//void DataCenter::updateMotorModelID(size_t index, int model_id)
+// void DataCenter::updateMotorModelID(size_t index, int model_id)
 //{
-//    if (index >= MAX_JOINT_NUM)
-//        throw std::out_of_range("joint index out of range");
+//     if (index >= MAX_JOINT_NUM)
+//         throw std::out_of_range("joint index out of range");
 
 //    if (model_id < 0 || model_id >= MAX_JOINT_NUM)
 //        throw std::out_of_range("model_id out of range");
@@ -119,11 +118,10 @@ void DataCenter::updateVelocityCommand(double linear_x, double angular_z, double
 //    motor_models_.write(arr);           // 整体写回
 //}
 
-
-//bool DataCenter::getModelIdByJointName(const std::string& joint_name,
-//                                      int& model_id) const
+// bool DataCenter::getModelIdByJointName(const std::string& joint_name,
+//                                       int& model_id) const
 //{
-//    auto map = joint_name_to_model_id.read();   // 注意：这是一个 value，不是指针
+//     auto map = joint_name_to_model_id.read();   // 注意：这是一个 value，不是指针
 
 //    auto it = map.find(joint_name);
 //    if (it == map.end())
@@ -133,9 +131,9 @@ void DataCenter::updateVelocityCommand(double linear_x, double angular_z, double
 //    return true;
 //}
 
-bool DataCenter::GetJointInfoByName(const std::string& name, JointInfo& out_info)
+bool DataCenter::GetJointInfoByName(const std::string &name, JointInfo &out_info)
 {
-    for (const auto& joint : motor_models_)
+    for (const auto &joint : motor_models_)
     {
         if (joint.name == name)
         {
@@ -149,7 +147,7 @@ bool DataCenter::GetJointInfoByName(const std::string& name, JointInfo& out_info
 
 bool DataCenter::GetJointInfoByModelID(const int model_id, JointInfo &out_info)
 {
-    for (const auto& joint : motor_models_)
+    for (const auto &joint : motor_models_)
     {
         if (joint.model_id == model_id)
         {
@@ -163,7 +161,7 @@ bool DataCenter::GetJointInfoByModelID(const int model_id, JointInfo &out_info)
 
 bool DataCenter::GetJointInfoByIndex(const int index, JointInfo &out_info)
 {
-    for (const auto& joint : motor_models_)
+    for (const auto &joint : motor_models_)
     {
         if (joint.index == index)
         {
@@ -180,7 +178,7 @@ bool DataCenter::WriteJointInfoByIndex(int index, JointInfo info)
     if (index < 0 || index >= static_cast<int>(MAX_JOINT_NUM))
         return false;
 
-    info.index = index;   // 🔒 数据仓库最终裁决 index
+    info.index = index; // 🔒 数据仓库最终裁决 index
 
     motor_models_[index] = std::move(info);
 
@@ -193,6 +191,7 @@ void DataCenter::UpdateCmdVel(const geometry_msgs::msg::Twist &msg)
     cmd.linear_x = msg.linear.x;
     cmd.linear_y = msg.linear.y;
     cmd.angular_z = msg.angular.z;
+    // std::cout << "Velocity: " << cmd.linear_x << " " << cmd.linear_y << " " << cmd.angular_z << std::endl;
     velocity_command_.write(std::move(cmd));
 }
 
@@ -218,7 +217,7 @@ void DataCenter::UpdateAction(const int msg)
         target_state = ControlStateMachineID::RL_Walk_CONTROL; // 测试模式
         break;
     case 4:
-        target_state = ControlStateMachineID::RL_Have_CONTROL; // 下蹲模式
+        target_state = ControlStateMachineID::RL_Robust_CONTROL; // 下蹲模式
         break;
     default:
         // RCLCPP_WARN(rclcpp::get_logger("DataCenter"),
@@ -252,7 +251,7 @@ void DataCenter::StoreRobotData(RobotData &&robot_data)
 {
     std::array<MotorState, MAX_JOINT_NUM> mss;
 
-    auto& motors = robot_data.motors();
+    auto &motors = robot_data.motors();
     size_t count = (motors.size() > MAX_JOINT_NUM) ? MAX_JOINT_NUM : motors.size();
 
     for (size_t i = 0; i < count; ++i)
@@ -268,7 +267,7 @@ void DataCenter::StoreRobotData(RobotData &&robot_data)
 
     joint_num_.write(count);
 
-    auto& imu = robot_data.imu();
+    auto &imu = robot_data.imu();
     UpdateIMU_Waist(imu[0]);
 
     // 存储IMU数据
@@ -276,46 +275,33 @@ void DataCenter::StoreRobotData(RobotData &&robot_data)
 
     motor_states_.write(std::move(mss));
 }
-
+void DataCenter::UpdateRobotExternalData(std::vector<ovinf::CsvLogger::Number> datas)
+{
+    dc_datas = datas;
+}
 std::string DataCenter::Serialize()
 {
     nlohmann::json j;
-
-    size_t joint_num = joint_num_.read();
-    std::array<MotorState, MAX_JOINT_NUM> motor_states = motor_states_.read();
-    for (size_t i = 0; i < joint_num; ++i)
+    
+    nlohmann::json arr = nlohmann::json::array();
+    for (const auto &v : dc_datas)
     {
-        const MotorState &motor = motor_states[i];
-        std::string title = JOINT_NAMES[i];
-        j[title]["JointMode"] = motor.JointMode();
-        j[title]["CurrentVelocity"] = motor.CurrentVelocity();
-        j[title]["TargetVelocity"] = motor.TargetVelocity();
-        j[title]["CurrentPosition"] = motor.CurrentPosition();
-        j[title]["TargetPosition"] = motor.TargetPosition();
-        j[title]["CurrentCurrent"] = motor.CurrentCurrent();
-        j[title]["TargetCurrent"] = motor.TargetCurrent();
-        j[title]["TargetTorque"] = motor.TargetTorque();
-        j[title]["Kp"] = motor.Kp();
-        j[title]["Kd"] = motor.Kd();
+        std::visit([&](auto &&x)
+                   {
+        using X = std::decay_t<decltype(x)>;
+        if constexpr (std::is_same_v<X, unsigned char>) {
+        arr.push_back(static_cast<int>(x));
+        } else {
+        arr.push_back(x);
+        } }, v);
     }
 
-    IMUData imu_data = imu_data_.read();
-    std::vector<double> imu(9);
-    imu.emplace_back(imu_data.Roll());
-    imu.emplace_back(imu_data.Pitch());
-    imu.emplace_back(imu_data.Yaw());
-    imu.emplace_back(imu_data.A_x());
-    imu.emplace_back(imu_data.A_y());
-    imu.emplace_back(imu_data.A_z());
-    imu.emplace_back(imu_data.W_x());
-    imu.emplace_back(imu_data.W_y());
-    imu.emplace_back(imu_data.W_z());
-    j["Waist_IMU"] = imu;
-
+    j["data"] = std::move(arr);
+    // std::cout  << "dc_datas size: " << dc_datas.size() << ", Serialized data: " << j.dump() << std::endl;
     return j.dump();
 }
 
-void Rot2RPY(Eigen::Matrix3f const& rot_mat, Eigen::Vector3f& res) 
+void Rot2RPY(Eigen::Matrix3f const &rot_mat, Eigen::Vector3f &res)
 {
     constexpr int row_num = 3;
     float roll_ = std::atan2(rot_mat(2, 1), rot_mat(2, 2));
@@ -324,7 +310,7 @@ void Rot2RPY(Eigen::Matrix3f const& rot_mat, Eigen::Vector3f& res)
         sqrt(rot_mat(2, 1) * rot_mat(2, 1) + rot_mat(2, 2) * rot_mat(2, 2)));
     float yaw_ = std::atan2(rot_mat(1, 0), rot_mat(0, 0));
     res << roll_, pitch_, yaw_;
-  }
+}
 
 void DataCenter::UpdateIMU_Waist(IMUData &imu)
 {
@@ -374,9 +360,9 @@ void DataCenter::UpdateIMU_Waist(IMUData &imu)
 
     Eigen::Matrix3f Rbi;
     Rbi << 1, 0, 0, 0, 1, 0, 0, 0, 1;
-  
+
     Eigen::Matrix3f Rwi;
-    Eigen::AngleAxisf roll(imu.Roll() , Eigen::Vector3f::UnitX());
+    Eigen::AngleAxisf roll(imu.Roll(), Eigen::Vector3f::UnitX());
     Eigen::AngleAxisf pitch(imu.Pitch(),
                             Eigen::Vector3f::UnitY());
     Eigen::AngleAxisf yaw(imu.Yaw(),
@@ -388,19 +374,18 @@ void DataCenter::UpdateIMU_Waist(IMUData &imu)
     imu.Roll(rpy_true(0));
     imu.Pitch(rpy_true(1));
     imu.Yaw(rpy_true(2));
-  
+
     Eigen::Vector3f a_i(imu.A_x(), imu.A_y(),
                         imu.A_z());
     Eigen::Vector3f a_b = Rbi * a_i;
     imu.A_x(a_b(0));
     imu.A_y(a_b(1));
     imu.A_x(a_b(2));
-  
+
     Eigen::Vector3f w_i(imu.W_x(), imu.W_y(),
                         imu.W_z());
     Eigen::Vector3f w_b = Rbi * w_i;
     imu.W_x(w_b(0));
     imu.W_y(w_b(1));
     imu.W_z(w_b(2));
-
 }

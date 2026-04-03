@@ -133,7 +133,6 @@ namespace ovinf
   protected:
     int decimation_;
     bool perception_enabled_ = false;
-
     VectorT command_;
     size_t counter_ = 0;
     VectorT default_position_;

@@ -13,7 +13,8 @@
 #include <optional>
 #include <string>
 #include <thread>
-
+#include <algorithm>
+#include <cmath>
 #include "atomicops.h"
 #include "ovinf.hpp"
 #include "readerwriterqueue.h"

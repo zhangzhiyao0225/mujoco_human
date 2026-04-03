@@ -65,7 +65,8 @@ bool RobotStateMachine::switchToState(ControlStateMachineID target_state_id)
         {
             can_switch = (target_state_id == ControlStateMachineID::RL_Stant_CONTROL ||
                           target_state_id == ControlStateMachineID::RL_Walk_CONTROL ||
-                          target_state_id == ControlStateMachineID::PASSIVE);
+                          target_state_id == ControlStateMachineID::PASSIVE||
+                          target_state_id == ControlStateMachineID::RL_Robust_CONTROL );
         }
         // rl -> passive 或 down（不能切回 default）
         else if (current_state_id_ == ControlStateMachineID::RL_Stant_CONTROL)
@@ -73,16 +74,16 @@ bool RobotStateMachine::switchToState(ControlStateMachineID target_state_id)
             can_switch = (target_state_id == ControlStateMachineID::PASSIVE ||
                           target_state_id == ControlStateMachineID::DOWN ||
                           target_state_id == ControlStateMachineID::RL_Walk_CONTROL ||
-                          target_state_id == ControlStateMachineID::RL_Have_CONTROL);
+                          target_state_id == ControlStateMachineID::RL_Robust_CONTROL);
         }
         else if (current_state_id_ == ControlStateMachineID::RL_Walk_CONTROL)
         {
             can_switch = (target_state_id == ControlStateMachineID::PASSIVE ||
                           target_state_id == ControlStateMachineID::DOWN ||
                           target_state_id == ControlStateMachineID::RL_Stant_CONTROL ||
-                          target_state_id == ControlStateMachineID::RL_Have_CONTROL);
+                          target_state_id == ControlStateMachineID::RL_Robust_CONTROL);
         }
-        else if (current_state_id_ == ControlStateMachineID::RL_Have_CONTROL)
+        else if (current_state_id_ == ControlStateMachineID::RL_Robust_CONTROL)
         {
             can_switch = (target_state_id == ControlStateMachineID::PASSIVE ||
                           target_state_id == ControlStateMachineID::DOWN ||
@@ -268,7 +269,7 @@ bool RobotStateMachine::canSwitchTo(ControlStateMachineID target_state_id) const
     {
         return (target_state_id == ControlStateMachineID::RL_Stant_CONTROL ||
                 target_state_id == ControlStateMachineID::DEFAULT ||
-                target_state_id == ControlStateMachineID::TEST);
+                target_state_id == ControlStateMachineID::RL_Robust_CONTROL);
     }
 
     // default -> rl, down 或 passive
@@ -276,7 +277,8 @@ bool RobotStateMachine::canSwitchTo(ControlStateMachineID target_state_id) const
     {
         return (target_state_id == ControlStateMachineID::RL_Stant_CONTROL ||
                 target_state_id == ControlStateMachineID::RL_Walk_CONTROL ||
-                target_state_id == ControlStateMachineID::PASSIVE);
+                target_state_id == ControlStateMachineID::PASSIVE ||
+                target_state_id == ControlStateMachineID::RL_Robust_CONTROL);
     }
 
     // rl -> passive 或 down（不能切回 default）
@@ -284,21 +286,25 @@ bool RobotStateMachine::canSwitchTo(ControlStateMachineID target_state_id) const
     {
         return (target_state_id == ControlStateMachineID::PASSIVE ||
                 target_state_id == ControlStateMachineID::RL_Walk_CONTROL ||
-                target_state_id == ControlStateMachineID::DOWN);
+                target_state_id == ControlStateMachineID::DOWN ||
+                target_state_id == ControlStateMachineID::RL_Robust_CONTROL);
     }
 
     if (current_state_id_ == ControlStateMachineID::RL_Walk_CONTROL)
     {
         return (target_state_id == ControlStateMachineID::RL_Stant_CONTROL ||
                 target_state_id == ControlStateMachineID::PASSIVE ||
-                target_state_id == ControlStateMachineID::DOWN);
+                target_state_id == ControlStateMachineID::DOWN ||
+                target_state_id == ControlStateMachineID::RL_Robust_CONTROL);
     }
 
     // down -> default 或 passive
-    if (current_state_id_ == ControlStateMachineID::DOWN)
+    if (current_state_id_ == ControlStateMachineID::RL_Robust_CONTROL)
     {
         return (target_state_id == ControlStateMachineID::DEFAULT ||
-                target_state_id == ControlStateMachineID::PASSIVE);
+                target_state_id == ControlStateMachineID::PASSIVE)||
+                target_state_id == ControlStateMachineID::RL_Stant_CONTROL||
+                target_state_id == ControlStateMachineID::RL_Walk_CONTROL;
     }
 
     // test -> passive

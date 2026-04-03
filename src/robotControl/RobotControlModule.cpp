@@ -12,6 +12,7 @@
 #include "nodes/policy_ctl_leg_only.hpp"
 #include "nodes/policy_ctr_leg_waist.hpp"
 #include "nodes/policy_ctr_21dof.hpp"
+#include "nodes/policy_ctr_auto.hpp"
 
 RobotControlModule::RobotControlModule(string name)
 {
@@ -28,7 +29,7 @@ RobotControlModule::RobotControlModule(string name)
     rQos.history().depth = 1;
     sa.subQos.rq = &rQos;
 
-    SIMPLE_INIT_SUB_PTR(subscriber_, RobotData, 60, &sa);
+    SIMPLE_INIT_SUB_PTR(subscriber_, RobotData, 65, &sa);
     subscriber_->Startup();
 
     BackPublisherInitParam pa;
@@ -42,7 +43,7 @@ RobotControlModule::RobotControlModule(string name)
     qos.history().depth = 1;
     pa.pubQos.wq = &qos;
  
-    SIMPLE_INIT_PUB_PTR(publish_, RobotControlCommand, 50, &pa);
+    SIMPLE_INIT_PUB_PTR(publish_, RobotControlCommand, 55, &pa);
 
     publish_->Startup();
 
@@ -128,13 +129,15 @@ void RobotControlModule::registerAllStates()
     // 创建所有状态节点
     auto passive_state = std::make_shared<JointPassive>();
     auto stand_state = std::make_shared<ovinf::PolicyCtrLegWaist>(robot_);
-    auto walk_state = std::make_shared<ovinf::PolicyCtr21DoF>(robot_);
+    // auto walk_state = std::make_shared<ovinf::PolicyCtr21DoF>(robot_);
     auto init_state = std::make_shared<ovinf::InitPosController>(robot_);
+    auto auto_state = std::make_shared<ovinf::PolicyCtr21DoF>(robot_);
     // 注册到状态机
     RobotStateMachineInstance->registerState(ControlStateMachineID::DEFAULT, init_state);
     RobotStateMachineInstance->registerState(ControlStateMachineID::PASSIVE, passive_state);
     RobotStateMachineInstance->registerState(ControlStateMachineID::RL_Stant_CONTROL, stand_state);
-    RobotStateMachineInstance->registerState(ControlStateMachineID::RL_Walk_CONTROL, walk_state);
+    // RobotStateMachineInstance->registerState(ControlStateMachineID::RL_Walk_CONTROL, walk_state);
+    RobotStateMachineInstance->registerState(ControlStateMachineID::RL_Robust_CONTROL, auto_state);
 
     std::cout << "[RobotControlModule] 已注册所有状态节点" << std::endl;
 }

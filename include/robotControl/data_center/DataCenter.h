@@ -4,6 +4,7 @@
 
 #pragma once
 
+#include "utils/csv_logger.hpp"
 #include "robotControl/data_center/ThreadSafeData.h"
 #include "robotdds/RobotData.h"
 #include "robotdds/RobotRecvData.h"
@@ -12,11 +13,14 @@
 #include <cstdint>
 #include <cstddef>
 #include <map>
+#include <vector>
 #include <iostream>
 #include <unordered_map>
 #include "Sigleton.h"
 #include "PublicDefine.h"
 #include "geometry_msgs/msg/twist.hpp"
+#include <variant>
+#include <type_traits>
 
 /**
  * @brief 最大关节数量（由DDS协议定义，数组大小固定）
@@ -45,7 +49,7 @@ enum class ControlStateMachineID : int32_t
     TEST = 3,     // 测试模式
     RL_Stant_CONTROL = 4, // 强化学习控制模式
     RL_Walk_CONTROL = 5,  // 强化学习控制模式
-    RL_Have_CONTROL = 6,   // 强化学习控制模式
+    RL_Robust_CONTROL = 6,   // 强化学习控制模式
 };
 
 /**
@@ -201,17 +205,18 @@ public:
     bool WriteJointInfoByIndex(int index, JointInfo info);
 
 public:
-    // joint_name -> model_id
     ThreadSafeData<std::unordered_map<std::string, int>> joint_name_to_model_id;
 
     _PROPERTY(std::string , Robot_Alarm, "")
     _PROPERTY(std::string , Robot_Heart, "OFF-Line")
-
+    std::vector<ovinf::CsvLogger::Number> dc_datas;
 public:
     std::string Serialize();
     void UpdateCmdVel(const geometry_msgs::msg::Twist &msg);
     void UpdateAction(const int msg);
     void StoreRobotData(RobotData &&robot_data);
+
+    void UpdateRobotExternalData(std::vector<ovinf::CsvLogger::Number>);
 private:
     void UpdateIMU_Waist(IMUData &imu);
 private:
@@ -223,9 +228,6 @@ private:
     ThreadSafeData<ControlStateMachineID> state_machine_id_;                 // 状态机编号（当前状态，可直接修改以请求状态切换）
     ThreadSafeData<size_t> joint_num_;                                       // 实际关节数量
     ThreadSafeData<VelocityCommand> velocity_command_;                       // 速度指令（线速度和角速度）
-//    // model_id -> sign
-//    ThreadSafeData<std::array<int, MAX_JOINT_NUM>> motor_sign;
-//    // index -> model_id
 
     std::array<JointInfo,MAX_JOINT_NUM> motor_models_;
     std::unordered_map<std::string, int> joint_name_to_index;

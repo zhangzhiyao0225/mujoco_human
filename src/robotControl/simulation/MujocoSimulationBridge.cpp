@@ -180,7 +180,7 @@ void MujocoSimulationBridge::start()
     wqos.history().depth = 1;
     pa.pubQos.wq = &wqos;
 
-    SIMPLE_INIT_PUB_PTR(robot_data_publisher_, RobotData, 60, &pa);
+    SIMPLE_INIT_PUB_PTR(robot_data_publisher_, RobotData, 65, &pa);
     robot_data_publisher_->Startup();
 
     // 初始化DDS订阅者（订阅RobotControlCommand）
@@ -198,7 +198,7 @@ void MujocoSimulationBridge::start()
     // 创建自定义处理器
     auto worker_ptr = std::make_shared<::bitbot::ReadWorkerTpl<RobotControlCommand, ::msgproc::SimulationBridgeCommandProcessor>>(1024);
     auto listener = std::make_shared<::bitbot::BackSubListener>(worker_ptr);
-    robot_control_command_subscriber_ = std::make_shared<::bitbot::BackSubscriber>(50, new RobotControlCommandPubSubType, worker_ptr, listener);
+    robot_control_command_subscriber_ = std::make_shared<::bitbot::BackSubscriber>(55, new RobotControlCommandPubSubType, worker_ptr, listener);
     robot_control_command_subscriber_->InitParam(&sa);
     robot_control_command_subscriber_->Startup();
 

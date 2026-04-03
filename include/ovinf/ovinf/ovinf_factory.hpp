@@ -8,7 +8,7 @@
 #include "ovinf_locomotion.h"
 #include "ovinf_perceptive.h"
 #include "ovinf_rnn.h"
-
+#include "ovinf_locomotion_21.h"
 namespace ovinf {
 
 class PolicyFactory {
@@ -27,6 +27,8 @@ class PolicyFactory {
       return std::make_shared<PerceptivePolicy>(config);
     } else if (policy_type == "Locomotion") {
       return std::make_shared<LocomotionPolicy>(config);
+    } else if (policy_type == "Locomotion21") {
+      return std::make_shared<Locomotion21Policy>(config);
     } else if (policy_type == "RNN") {
       return std::make_shared<RnnPolicy>(config);
     } else {

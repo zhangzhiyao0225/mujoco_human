@@ -4,10 +4,10 @@
 #include <filesystem>
 #include <vector>
 
-// #include "filter/filter_factory.hpp"
+#include "filter/filter_factory.hpp"
 #include "robot/base/robot_base.hpp"
 #include "my_mj_common.h"
-// #include "utils/csv_logger.hpp"
+#include "utils/csv_logger.hpp"
 #include <sstream>
 #include <LogDefine.h>
 #include "data_center/DataCenter.h"
@@ -32,14 +32,14 @@ namespace ovinf
       ObserverMyMj(RobotBase<float> *robot, const YAML::Node &config, DataCenter *dc)
           : ObserverBase(robot, config), dc_(dc)
       {
-        // // Create Filter
-        // motor_pos_filter_ =
-        //     FilterFactory::CreateFilter(config["motor_pos_filter"]);
-        // motor_vel_filter_ =
-        //     FilterFactory::CreateFilter(config["motor_vel_filter"]);
-        // ang_vel_filter_ = FilterFactory::CreateFilter(config["ang_vel_filter"]);
-        // acc_filter_ = FilterFactory::CreateFilter(config["acc_filter"]);
-        // eluer_rpy_filter_ = FilterFactory::CreateFilter(config["euler_filter"]);
+        // Create Filter
+        motor_pos_filter_ =
+            FilterFactory::CreateFilter(config["motor_pos_filter"]);
+        motor_vel_filter_ =
+            FilterFactory::CreateFilter(config["motor_vel_filter"]);
+        ang_vel_filter_ = FilterFactory::CreateFilter(config["ang_vel_filter"]);
+        acc_filter_ = FilterFactory::CreateFilter(config["acc_filter"]);
+        eluer_rpy_filter_ = FilterFactory::CreateFilter(config["euler_filter"]);
 
         // Create Logger
         log_flag_ = config["log_data"].as<bool>();
@@ -119,11 +119,12 @@ namespace ovinf
       inline void WriteLog();
 
     private:
-      // FilterBase<VectorT>::Ptr motor_pos_filter_;
-      // FilterBase<VectorT>::Ptr motor_vel_filter_;
-      // FilterBase<VectorT>::Ptr ang_vel_filter_;
-      // FilterBase<VectorT>::Ptr acc_filter_;
-      // FilterBase<VectorT>::Ptr eluer_rpy_filter_;
+      FilterBase<VectorT>::Ptr motor_pos_filter_;
+      FilterBase<VectorT>::Ptr motor_vel_filter_;
+      FilterBase<VectorT>::Ptr ang_vel_filter_;
+      FilterBase<VectorT>::Ptr acc_filter_;
+      FilterBase<VectorT>::Ptr eluer_rpy_filter_;
+      CsvLogger::Ptr csv_logger_;
 
       bool log_flag_ = false;
       DataCenter *dc_{};
@@ -161,7 +162,7 @@ namespace ovinf
                 << ", KD: " << info.kd;
 
             std::string log_str = oss.str();
-            std::cout << log_str << std::endl;
+            // std::cout << log_str << std::endl;
             TaskLOG_INFO(log_str);
           }
         }
@@ -363,6 +364,17 @@ namespace ovinf
       headers.push_back("joint_target_torque_" + std::to_string(i));
     }
 
+    for (size_t i = 0; i < joint_size_; ++i)
+    {
+      headers.push_back("joint_kp_" + std::to_string(i));
+    }
+
+    for (size_t i = 0; i < joint_size_; ++i)
+    {
+      headers.push_back("joint_kd_" + std::to_string(i));
+    }
+    
+
     // Acc
     headers.push_back("acc_x");
     headers.push_back("acc_y");
@@ -383,82 +395,97 @@ namespace ovinf
     headers.push_back("proj_gravity_y");
     headers.push_back("proj_gravity_z");
 
-    // csv_logger_ = std::make_shared<CsvLogger>(logger_file, headers);
+    csv_logger_ = std::make_shared<CsvLogger>(logger_file, headers);
   }
 
   void RobotMyMj::ObserverMyMj::WriteLog()
   {
-    // std::vector<CsvLogger::Number> datas;
+    std::vector<CsvLogger::Number> datas;
 
-    // // Motor actual pos
-    // for (size_t i = 0; i < motor_size_; ++i)
-    // {
-    //   datas.push_back(motor_actual_position_[i]);
-    // }
+    // Motor actual pos
+    for (size_t i = 0; i < motor_size_; ++i)
+    {
+      datas.push_back(motor_actual_position_[i]);
+    }
 
-    // // Motor actual vel
-    // for (size_t i = 0; i < motor_size_; ++i)
-    // {
-    //   datas.push_back(motor_actual_velocity_[i]);
-    // }
+    // Motor actual vel
+    for (size_t i = 0; i < motor_size_; ++i)
+    {
+      datas.push_back(motor_actual_velocity_[i]);
+    }
 
-    // // Joint actual pos
-    // for (size_t i = 0; i < joint_size_; ++i)
-    // {
-    //   datas.push_back(joint_actual_position_[i]);
-    // }
+    // Joint actual pos
+    for (size_t i = 0; i < joint_size_; ++i)
+    {
+      datas.push_back(joint_actual_position_[i]);
+    }
 
-    // // Joint actual vel
-    // for (size_t i = 0; i < joint_size_; ++i)
-    // {
-    //   datas.push_back(joint_actual_velocity_[i]);
-    // }
+    // Joint actual vel
+    for (size_t i = 0; i < joint_size_; ++i)
+    {
+      datas.push_back(joint_actual_velocity_[i]);
+    }
 
-    // // Motor target pos
-    // for (size_t i = 0; i < motor_size_; ++i)
-    // {
-    //   datas.push_back(robot_->Executor()->MotorTargetPosition()[i]);
-    // }
+    // Motor target pos
+    for (size_t i = 0; i < motor_size_; ++i)
+    {
+      datas.push_back(robot_->Executor()->MotorTargetPosition()[i]);
+    }
 
-    // // Motor target torque
-    // for (size_t i = 0; i < motor_size_; ++i)
-    // {
-    //   datas.push_back(robot_->Executor()->MotorTargetTorque()[i]);
-    // }
+    // Motor target torque
+    for (size_t i = 0; i < motor_size_; ++i)
+    {
+      datas.push_back(robot_->Executor()->MotorTargetTorque()[i]);
+    }
 
-    // // Joint target pos
-    // for (size_t i = 0; i < joint_size_; ++i)
-    // {
-    //   datas.push_back(robot_->Executor()->JointTargetPosition()[i]);
-    // }
+    // Joint target pos
+    for (size_t i = 0; i < joint_size_; ++i)
+    {
+      datas.push_back(robot_->Executor()->JointTargetPosition()[i]);
+    }
 
-    // // Joint target torque
-    // for (size_t i = 0; i < joint_size_; ++i)
-    // {
-    //   datas.push_back(robot_->Executor()->JointTargetTorque()[i]);
-    // }
+    // Joint target torque
 
-    // // Acc
-    // datas.push_back(acceleration_[0]);
-    // datas.push_back(acceleration_[1]);
-    // datas.push_back(acceleration_[2]);
+    for (size_t i = 0; i < joint_size_; ++i)
+    {
+      datas.push_back(robot_->Executor()->JointTargetTorque()[i]);
+    }
 
-    // // Ang vel
-    // datas.push_back(angular_velocity_[0]);
-    // datas.push_back(angular_velocity_[1]);
-    // datas.push_back(angular_velocity_[2]);
+    // Joint kp
+    for (size_t i = 0; i < joint_size_; ++i)
+    {
+      datas.push_back(robot_->Executor()->JointTargetPGain()[i]);
+    }
 
-    // // Euler RPY
-    // datas.push_back(euler_rpy_[0]);
-    // datas.push_back(euler_rpy_[1]);
-    // datas.push_back(euler_rpy_[2]);
+    // Joint kd
+    for (size_t i = 0; i < joint_size_; ++i)
+    {
+      datas.push_back(robot_->Executor()->JointTargetDGain()[i]);
+    }
 
-    // // Proj gravity
-    // datas.push_back(proj_gravity_[0]);
-    // datas.push_back(proj_gravity_[1]);
-    // datas.push_back(proj_gravity_[2]);
+    // Acc
+    datas.push_back(acceleration_[0]);
+    datas.push_back(acceleration_[1]);
+    datas.push_back(acceleration_[2]);
 
-    // csv_logger_->Write(datas);
+    // Ang vel
+    datas.push_back(angular_velocity_[0]);
+    datas.push_back(angular_velocity_[1]);
+    datas.push_back(angular_velocity_[2]);
+
+    // Euler RPY
+    datas.push_back(euler_rpy_[0]);
+    datas.push_back(euler_rpy_[1]);
+    datas.push_back(euler_rpy_[2]);
+
+    // Proj gravity
+    datas.push_back(proj_gravity_[0]);
+    datas.push_back(proj_gravity_[1]);
+    datas.push_back(proj_gravity_[2]);
+
+    dc_->UpdateRobotExternalData(datas);
+
+    csv_logger_->Write(datas);
   }
 
 } // namespace ovinf
